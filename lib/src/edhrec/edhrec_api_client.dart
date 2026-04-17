@@ -16,11 +16,9 @@ class EdhrecApiClient {
   ///
   /// Accepts an optional [httpClient] and [rateLimiter] for dependency
   /// injection and shared rate limiting.
-  EdhrecApiClient({
-    http.Client? httpClient,
-    RateLimiter? rateLimiter,
-  })  : _httpClient = httpClient ?? http.Client(),
-        _rateLimiter = rateLimiter ?? RateLimiter();
+  EdhrecApiClient({http.Client? httpClient, RateLimiter? rateLimiter})
+    : _httpClient = httpClient ?? http.Client(),
+      _rateLimiter = rateLimiter ?? RateLimiter();
 
   /// Fetches EDHREC data for a card by its sanitized name.
   ///
@@ -46,12 +44,88 @@ class EdhrecApiClient {
   /// Converts a card display name to the URL-safe slug EDHREC expects.
   ///
   /// Example: "Sol Ring" -> "sol-ring"
-  static String sanitizeCardName(String name) {
-    return name
-        .toLowerCase()
-        .replaceAll(RegExp(r"[',.]"), '')
-        .replaceAll(RegExp(r'[^a-z0-9]+'), '-')
-        .replaceAll(RegExp(r'^-|-$'), '');
+  static String sanitizeCardName(String raw) {
+    // For split / dual-face names like "Gwen Stacy // Ghost Spider" only use the first part.
+    if (raw.contains('//')) {
+      raw = raw.split('//')[0].trim();
+    }
+    var s = raw.replaceAll('+', ' ');
+    s = s.toLowerCase();
+    // Normalize diacritics to ASCII. We remove combining marks after NFD and also
+    // map certain multi-char ligatures.
+    // Dart (without third-party) doesn't have direct unicode normalization, but for
+    // common commander-name characters we can transliterate via map.
+    const multiMap = {
+      'æ': 'ae',
+      'œ': 'oe',
+      'ß': 'ss',
+      'ø': 'o',
+      'ð': 'd',
+      'þ': 'th',
+      'å': 'a',
+    };
+    const singleMap = {
+      'á': 'a',
+      'à': 'a',
+      'â': 'a',
+      'ä': 'a',
+      'ã': 'a',
+      'å': 'a',
+      'ā': 'a',
+      'é': 'e',
+      'è': 'e',
+      'ê': 'e',
+      'ë': 'e',
+      'ė': 'e',
+      'ę': 'e',
+      'ē': 'e',
+      'í': 'i',
+      'ì': 'i',
+      'î': 'i',
+      'ï': 'i',
+      'ī': 'i',
+      'ó': 'o',
+      'ò': 'o',
+      'ô': 'o',
+      'ö': 'o',
+      'õ': 'o',
+      'ő': 'o',
+      'ō': 'o',
+      'ú': 'u',
+      'ù': 'u',
+      'û': 'u',
+      'ü': 'u',
+      'ű': 'u',
+      'ū': 'u',
+      'ý': 'y',
+      'ÿ': 'y',
+      'ç': 'c',
+      'ñ': 'n',
+    };
+    final buffer = StringBuffer();
+    for (final r in s.runes) {
+      final ch = String.fromCharCode(r);
+      if (multiMap.containsKey(ch)) {
+        buffer.write(multiMap[ch]);
+      } else if (singleMap.containsKey(ch)) {
+        buffer.write(singleMap[ch]);
+      } else {
+        buffer.write(ch);
+      }
+    }
+    s = buffer.toString();
+    // Remove standard colon and modifier letter colon (U+A789) without creating word breaks.
+    s = s.replaceAll(RegExp(r'[:꞉]'), '');
+    // Remove apostrophes/backticks
+    s = s.replaceAll(RegExp(r"['`]"), "");
+    // Replace any remaining non-alphanumeric (except space & hyphen) with space
+    s = s.replaceAll(RegExp(r"[^a-z0-9\s-]"), " ");
+    // Collapse whitespace
+    s = s.replaceAll(RegExp(r"\s+"), " ").trim();
+    s = s.replaceAll(' ', '-');
+    // Collapse multiple hyphens
+    s = s.replaceAll(RegExp(r"-+"), "-");
+    return s;
   }
 
   /// Closes the underlying HTTP client.

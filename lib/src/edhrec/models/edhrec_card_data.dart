@@ -37,7 +37,7 @@ class EdhrecCardData {
 
   factory EdhrecCardData.fromJson(Map<String, dynamic> json) {
     final container = json['container'] as Map<String, dynamic>? ?? {};
-    final jsondict = container['jsondict'] as Map<String, dynamic>? ?? {};
+    final jsondict = container['json_dict'] as Map<String, dynamic>? ?? {};
     final cardlists = jsondict['cardlists'] as List<dynamic>? ?? [];
     final panels = json['panels'] as Map<String, dynamic>? ?? {};
 
@@ -169,10 +169,7 @@ class EdhrecCombo {
   /// EDHREC relative URL for the combo.
   final String href;
 
-  const EdhrecCombo({
-    required this.description,
-    required this.href,
-  });
+  const EdhrecCombo({required this.description, required this.href});
 
   factory EdhrecCombo.fromJson(Map<String, dynamic> json) {
     return EdhrecCombo(
