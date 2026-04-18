@@ -4,12 +4,14 @@ void main() async {
   final api = MtgCardApi();
 
   try {
-    // Scryfall: search for a card (rate-limited)
-    final card = await api.getCardByName('Sol Ring');
-    print('${card.name} - ${card.oracleText}');
+    // Scryfall: fetch card
+    var result = await api.getCardByName('Sol Ring');
+    print('${result.card.name} - ${result.card.oracleText}');
 
-    // EDHREC: get commander stats
-    final edhrecData = await api.getEdhrecData('Sol Ring');
+    // EDHREC: decorate with card usage stats
+    result = await api.decorateWithEdhrec(result);
+    final edhrecData = result.edhrecData!;
+
     print('Top commanders using ${edhrecData.name}:');
     for (final commander in edhrecData.topCommanders.take(5)) {
       final pct = (commander.inclusionRate * 100).toStringAsFixed(1);

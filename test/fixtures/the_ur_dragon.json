@@ -1,0 +1,5762 @@
+{
+  "avg_price": 2178.0,
+  "creature": 32,
+  "instant": 7,
+  "sorcery": 7,
+  "artifact": 9,
+  "enchantment": 8,
+  "battle": 0,
+  "planeswalker": 1,
+  "land": 35,
+  "basic": 9,
+  "nonbasic": 26,
+  "deck_size": 93,
+  "num_decks_avg": 45856,
+  "total_card_count": 100,
+  "similar": [
+    {
+      "color_identity": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "cmc": 5.0,
+      "id": "565b2a40-57b1-451f-8c2a-e02222502288",
+      "image_uris": [
+        {
+          "normal": "https://cards.scryfall.io/normal/front/5/6/565b2a40-57b1-451f-8c2a-e02222502288.jpg?1562608891",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/5/6/565b2a40-57b1-451f-8c2a-e02222502288.jpg?1562608891"
+        }
+      ],
+      "layout": "normal",
+      "name": "Scion of the Ur-Dragon",
+      "names": [
+        "Scion of the Ur-Dragon"
+      ],
+      "prices": {
+        "cardhoarder": {
+          "price": 0.02,
+          "url": "https://www.cardhoarder.com/cards/25767?affiliate_id=edhrec",
+          "slug": "25767"
+        },
+        "cardkingdom": {
+          "price": 9.99,
+          "url": "https://www.cardkingdom.com/mtg/commander-2017/scion-of-the-ur-dragon?partner=edhrec&utm_source=edhrec&utm_medium=affiliate&utm_campaign=edhrec",
+          "slug": "mtg/commander-2017/scion-of-the-ur-dragon"
+        },
+        "cardmarket": {
+          "price": 2.99,
+          "set": "Time Spiral",
+          "url": "https://www.cardmarket.com/en/Magic/Products/Search?searchString=Scion+of+the+Ur-Dragon"
+        },
+        "face2face": {
+          "price": 8.03,
+          "url": "https://www.facetofacegames.com/search?q=Scion of the Ur-Dragon",
+          "slug": "Scion of the Ur-Dragon"
+        },
+        "manapool": {
+          "price": 5.38,
+          "slug": "tsp/246/scion-of-the-ur-dragon"
+        },
+        "mtgstocks": {
+          "price": 8.88,
+          "slug": "35283-scion-of-the-ur-dragon",
+          "url": "https://www.mtgstocks.com/prints/35283-scion-of-the-ur-dragon"
+        },
+        "scg": {
+          "price": 9.99,
+          "slug": "scion-of-the-ur-dragon-sgl-mtg-c17-192-enn"
+        },
+        "tcgplayer": {
+          "price": 8.95,
+          "url": "https://www.tcgplayer.com/product/139827/magic-commander-2017-scion-of-the-ur-dragon",
+          "slug": "139827/magic-commander-2017-scion-of-the-ur-dragon",
+          "subType": "Normal",
+          "priceSource": "midPrice",
+          "_tier": 1
+        },
+        "tcgl": {
+          "price": 221,
+          "slug": "tsp_246_en",
+          "price_usd": 10.81
+        }
+      },
+      "primary_type": "Creature",
+      "rarity": "rare",
+      "salt": 0.9186046511627907,
+      "sanitized": "scion-of-the-ur-dragon",
+      "scryfall_uri": "https://scryfall.com/card/c17/192/scion-of-the-ur-dragon?utm_source=api",
+      "type": "Legendary Creature \u2014 Dragon Avatar",
+      "legal_commander": true,
+      "url": "/commanders/scion-of-the-ur-dragon"
+    },
+    {
+      "color_identity": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "cmc": 7.0,
+      "id": "6dd0b9b0-55f4-4ce7-a916-6f23687f3fe4",
+      "image_uris": [
+        {
+          "normal": "https://cards.scryfall.io/normal/front/6/d/6dd0b9b0-55f4-4ce7-a916-6f23687f3fe4.jpg?1627709478",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/6/d/6dd0b9b0-55f4-4ce7-a916-6f23687f3fe4.jpg?1627709478"
+        }
+      ],
+      "layout": "normal",
+      "name": "Tiamat",
+      "names": [
+        "Tiamat"
+      ],
+      "prices": {
+        "cardhoarder": {
+          "price": 0.02,
+          "url": "https://www.cardhoarder.com/cards/91972?affiliate_id=edhrec",
+          "slug": "91972"
+        },
+        "cardkingdom": {
+          "price": 27.99,
+          "url": "https://www.cardkingdom.com/mtg/adventures-in-the-forgotten-realms/tiamat?partner=edhrec&utm_source=edhrec&utm_medium=affiliate&utm_campaign=edhrec",
+          "slug": "mtg/adventures-in-the-forgotten-realms/tiamat"
+        },
+        "cardmarket": {
+          "price": 18.45,
+          "set": "Adventures in the Forgotten Realms",
+          "url": "https://www.cardmarket.com/en/Magic/Products/Search?searchString=Tiamat"
+        },
+        "face2face": {
+          "price": 21.92,
+          "url": "https://www.facetofacegames.com/search?q=Tiamat",
+          "slug": "Tiamat"
+        },
+        "manapool": {
+          "price": 21.67,
+          "slug": "afr/235/tiamat"
+        },
+        "mtgstocks": {
+          "price": 21.3,
+          "slug": "64467-tiamat",
+          "url": "https://www.mtgstocks.com/prints/64467-tiamat"
+        },
+        "scg": {
+          "price": 15.99,
+          "slug": "tiamat-sgl-mtg-prm-pp_afr_235-enf"
+        },
+        "tcgplayer": {
+          "price": 22.95,
+          "url": "https://www.tcgplayer.com/product/239195/magic-adventures-in-the-forgotten-realms-tiamat",
+          "slug": "239195/magic-adventures-in-the-forgotten-realms-tiamat",
+          "subType": "Normal",
+          "priceSource": "midPrice",
+          "_tier": 1
+        },
+        "tcgl": {
+          "price": 731,
+          "slug": "afr_235_en",
+          "price_usd": 35.88
+        }
+      },
+      "primary_type": "Creature",
+      "rarity": "mythic",
+      "salt": 0.9565217391304348,
+      "sanitized": "tiamat",
+      "scryfall_uri": "https://scryfall.com/card/afr/235/tiamat?utm_source=api",
+      "type": "Legendary Creature \u2014 Dragon God",
+      "legal_commander": true,
+      "url": "/commanders/tiamat"
+    },
+    {
+      "color_identity": [
+        "G",
+        "U",
+        "R"
+      ],
+      "cmc": 6.0,
+      "id": "a934590b-5c70-4f07-af67-fbe817a99531",
+      "image_uris": [
+        {
+          "normal": "https://cards.scryfall.io/normal/front/a/9/a934590b-5c70-4f07-af67-fbe817a99531.jpg?1674137589",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/a/9/a934590b-5c70-4f07-af67-fbe817a99531.jpg?1674137589"
+        }
+      ],
+      "layout": "normal",
+      "name": "Miirym, Sentinel Wyrm",
+      "names": [
+        "Miirym, Sentinel Wyrm"
+      ],
+      "prices": {
+        "cardhoarder": {
+          "price": 15.55,
+          "url": "https://www.cardhoarder.com/cards/100606?affiliate_id=edhrec",
+          "slug": "100606"
+        },
+        "cardkingdom": {
+          "price": 5.99,
+          "url": "https://www.cardkingdom.com/mtg/commander-legends-battle-for-baldurs-gate-variants/miirym-sentinel-wyrm-showcase?partner=edhrec&utm_source=edhrec&utm_medium=affiliate&utm_campaign=edhrec",
+          "slug": "mtg/commander-legends-battle-for-baldurs-gate-variants/miirym-sentinel-wyrm-showcase"
+        },
+        "cardmarket": {
+          "price": 5.56,
+          "set": "Commander Legends: Battle for Baldur's Gate: Extras",
+          "url": "https://www.cardmarket.com/en/Magic/Products/Search?searchString=Miirym%2C+Sentinel+Wyrm"
+        },
+        "face2face": {
+          "price": 6.57,
+          "url": "https://www.facetofacegames.com/search?q=Miirym, Sentinel Wyrm",
+          "slug": "Miirym, Sentinel Wyrm"
+        },
+        "manapool": {
+          "price": 4.65,
+          "slug": "clb/542/miirym-sentinel-wyrm"
+        },
+        "mtgstocks": {
+          "price": 4.97,
+          "slug": "76353-miirym-sentinel-wyrm-showcase",
+          "url": "https://www.mtgstocks.com/prints/76353-miirym-sentinel-wyrm-showcase"
+        },
+        "scg": {
+          "price": 5.09,
+          "slug": "miirym-sentinel-wyrm-sgl-mtg-clb2-431-enn"
+        },
+        "tcgplayer": {
+          "price": 6.04,
+          "url": "https://www.tcgplayer.com/product/273402/magic-commander-legends-battle-for-baldurs-gate-miirym-sentinel-wyrm-showcase",
+          "slug": "273402/magic-commander-legends-battle-for-baldurs-gate-miirym-sentinel-wyrm-showcase",
+          "subType": "Normal",
+          "priceSource": "midPrice",
+          "_tier": 1
+        },
+        "tcgl": {
+          "price": 178,
+          "slug": "clb_542_en",
+          "price_usd": 8.7
+        }
+      },
+      "primary_type": "Creature",
+      "rarity": "rare",
+      "salt": 1.784844384303112,
+      "sanitized": "miirym-sentinel-wyrm",
+      "scryfall_uri": "https://scryfall.com/card/clb/284/miirym-sentinel-wyrm?utm_source=api",
+      "type": "Legendary Creature \u2014 Dragon Spirit",
+      "legal_commander": true,
+      "url": "/commanders/miirym-sentinel-wyrm"
+    },
+    {
+      "color_identity": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "cmc": 7.0,
+      "id": "84238335-e08c-421c-b9b9-70a679ff2967",
+      "image_uris": [
+        {
+          "normal": "https://cards.scryfall.io/normal/front/8/4/84238335-e08c-421c-b9b9-70a679ff2967.jpg?1689995411",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/8/4/84238335-e08c-421c-b9b9-70a679ff2967.jpg?1689995411"
+        }
+      ],
+      "layout": "normal",
+      "name": "Morophon, the Boundless",
+      "names": [
+        "Morophon, the Boundless"
+      ],
+      "prices": {
+        "cardhoarder": {
+          "price": 0.02,
+          "url": "https://www.cardhoarder.com/cards/72374?affiliate_id=edhrec",
+          "slug": "72374"
+        },
+        "cardkingdom": {
+          "price": 8.49,
+          "url": "https://www.cardkingdom.com/mtg/modern-horizons/morophon-the-boundless?partner=edhrec&utm_source=edhrec&utm_medium=affiliate&utm_campaign=edhrec",
+          "slug": "mtg/modern-horizons/morophon-the-boundless"
+        },
+        "cardmarket": {
+          "price": 4.2,
+          "set": "Modern Horizons",
+          "url": "https://www.cardmarket.com/en/Magic/Products/Search?searchString=Morophon%2C+the+Boundless"
+        },
+        "face2face": {
+          "price": 8.77,
+          "url": "https://www.facetofacegames.com/search?q=Morophon, the Boundless",
+          "slug": "Morophon, the Boundless"
+        },
+        "manapool": {
+          "price": 6.84,
+          "slug": "m3c/157/morophon-the-boundless"
+        },
+        "mtgstocks": {
+          "price": 7.2,
+          "slug": "58898-morophon-the-boundless",
+          "url": "https://www.mtgstocks.com/prints/58898-morophon-the-boundless"
+        },
+        "scg": {
+          "price": 5.95,
+          "slug": "morophon-the-boundless-sgl-mtg-pwsb-mh1_001-enn"
+        },
+        "tcgplayer": {
+          "price": 7.56,
+          "url": "https://www.tcgplayer.com/product/229325/magic-the-list-reprints-morophon-the-boundless",
+          "slug": "229325/magic-the-list-reprints-morophon-the-boundless",
+          "subType": "Normal",
+          "priceSource": "midPrice",
+          "_tier": 1
+        },
+        "tcgl": {
+          "price": 255,
+          "slug": "m3c_157_en",
+          "price_usd": 12.5
+        }
+      },
+      "primary_type": "Creature",
+      "rarity": "mythic",
+      "salt": 0.6666666666666662,
+      "sanitized": "morophon-the-boundless",
+      "scryfall_uri": "https://scryfall.com/card/cmm/3/morophon-the-boundless?utm_source=api",
+      "type": "Legendary Creature \u2014 Shapeshifter",
+      "legal_commander": true,
+      "precon": "Everyone's Invited",
+      "url": "/commanders/morophon-the-boundless"
+    },
+    {
+      "color_identity": [
+        "R",
+        "W",
+        "B"
+      ],
+      "cmc": 4.0,
+      "id": "e71c8c39-3fbb-4a42-9cf6-b3224f5a56fc",
+      "image_uris": [
+        {
+          "normal": "https://cards.scryfall.io/normal/front/e/7/e71c8c39-3fbb-4a42-9cf6-b3224f5a56fc.jpg?1717013745",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/e/7/e71c8c39-3fbb-4a42-9cf6-b3224f5a56fc.jpg?1717013745"
+        }
+      ],
+      "layout": "normal",
+      "name": "Kaalia of the Vast",
+      "names": [
+        "Kaalia of the Vast"
+      ],
+      "prices": {
+        "cardhoarder": {
+          "price": 0.02,
+          "url": "https://www.cardhoarder.com/cards/125991?affiliate_id=edhrec",
+          "slug": "125991"
+        },
+        "cardkingdom": {
+          "price": 3.49,
+          "url": "https://www.cardkingdom.com/mtg/modern-horizons-3/kaalia-of-the-vast?partner=edhrec&utm_source=edhrec&utm_medium=affiliate&utm_campaign=edhrec",
+          "slug": "mtg/modern-horizons-3/kaalia-of-the-vast"
+        },
+        "cardmarket": {
+          "price": 1.88,
+          "set": "Modern Horizons 3",
+          "url": "https://www.cardmarket.com/en/Magic/Products/Search?searchString=Kaalia+of+the+Vast"
+        },
+        "face2face": {
+          "price": 2.92,
+          "url": "https://www.facetofacegames.com/search?q=Kaalia of the Vast",
+          "slug": "Kaalia of the Vast"
+        },
+        "manapool": {
+          "price": 1.87,
+          "slug": "pmei/2025-19/kaalia-of-the-vast"
+        },
+        "mtgstocks": {
+          "price": 2.48,
+          "slug": "111366-kaalia-of-the-vast",
+          "url": "https://www.mtgstocks.com/prints/111366-kaalia-of-the-vast"
+        },
+        "scg": {
+          "price": 3.39,
+          "slug": "kaalia-of-the-vast-sgl-mtg-2x2-235-enn"
+        },
+        "tcgplayer": {
+          "price": 2.0,
+          "url": "https://www.tcgplayer.com/product/652305/magic-unique-and-miscellaneous-promos-kaalia-of-the-vast-costco-bundle",
+          "slug": "652305/magic-unique-and-miscellaneous-promos-kaalia-of-the-vast-costco-bundle",
+          "subType": "Foil",
+          "priceSource": "midPrice",
+          "_tier": 1
+        },
+        "tcgl": {
+          "price": 70,
+          "slug": "pmei_2025-19_en",
+          "price_usd": 3.44
+        }
+      },
+      "primary_type": "Creature",
+      "rarity": "mythic",
+      "salt": 1.1871559633027513,
+      "sanitized": "kaalia-of-the-vast",
+      "scryfall_uri": "https://scryfall.com/card/mh3/290/kaalia-of-the-vast?utm_source=api",
+      "type": "Legendary Creature \u2014 Human Cleric",
+      "legal_commander": true,
+      "precon": "Heavenly Inferno",
+      "url": "/commanders/kaalia-of-the-vast"
+    },
+    {
+      "color_identity": [
+        "R"
+      ],
+      "cmc": 6.0,
+      "id": "0cb48015-627b-49cd-8dc3-d446e82b8172",
+      "image_uris": [
+        {
+          "normal": "https://cards.scryfall.io/normal/front/0/c/0cb48015-627b-49cd-8dc3-d446e82b8172.jpg?1743206700",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/0/c/0cb48015-627b-49cd-8dc3-d446e82b8172.jpg?1743206700"
+        }
+      ],
+      "layout": "normal",
+      "name": "Lathliss, Dragon Queen",
+      "names": [
+        "Lathliss, Dragon Queen"
+      ],
+      "prices": {
+        "cardhoarder": {
+          "price": 0.02,
+          "url": "https://www.cardhoarder.com/cards/134590?affiliate_id=edhrec",
+          "slug": "134590"
+        },
+        "cardkingdom": {
+          "price": 0.49,
+          "url": "https://www.cardkingdom.com/mtg/foundations/lathliss-dragon-queen?partner=edhrec&utm_source=edhrec&utm_medium=affiliate&utm_campaign=edhrec",
+          "slug": "mtg/foundations/lathliss-dragon-queen"
+        },
+        "cardmarket": {
+          "price": 0.36,
+          "set": "Magic: The Gathering Foundations: Starter Collection",
+          "url": "https://www.cardmarket.com/en/Magic/Products/Search?searchString=Lathliss%2C+Dragon+Queen"
+        },
+        "face2face": {
+          "price": 0.55,
+          "url": "https://www.facetofacegames.com/search?q=Lathliss, Dragon Queen",
+          "slug": "Lathliss, Dragon Queen"
+        },
+        "manapool": {
+          "price": 0.18,
+          "slug": "fdn/627/lathliss-dragon-queen"
+        },
+        "mtgstocks": {
+          "price": 0.42,
+          "slug": "126080-lathliss-dragon-queen",
+          "url": "https://www.mtgstocks.com/prints/126080-lathliss-dragon-queen"
+        },
+        "scg": {
+          "price": 0.75,
+          "slug": "lathliss-dragon-queen-sgl-mtg-fdn-627-enn"
+        },
+        "tcgplayer": {
+          "price": 0.5,
+          "url": "https://www.tcgplayer.com/product/624935/magic-commander-tarkir-dragonstorm-lathliss-dragon-queen",
+          "slug": "624935/magic-commander-tarkir-dragonstorm-lathliss-dragon-queen",
+          "subType": "Normal",
+          "priceSource": "midPrice",
+          "_tier": 1
+        },
+        "tcgl": {
+          "price": 18,
+          "slug": "fdn_627_en",
+          "price_usd": 0.89
+        }
+      },
+      "primary_type": "Creature",
+      "rarity": "rare",
+      "salt": 0.37869822485207083,
+      "sanitized": "lathliss-dragon-queen",
+      "scryfall_uri": "https://scryfall.com/card/tdc/219/lathliss-dragon-queen?utm_source=api",
+      "type": "Legendary Creature \u2014 Dragon",
+      "legal_commander": true,
+      "url": "/commanders/lathliss-dragon-queen"
+    }
+  ],
+  "header": "The Ur-Dragon (Commander)",
+  "panels": {
+    "piechart": {
+      "content": [
+        {
+          "label": "Land",
+          "value": 35,
+          "color": "#e98125"
+        },
+        {
+          "label": "Planeswalker",
+          "value": 1,
+          "color": "#7b6688"
+        },
+        {
+          "label": "Enchantment",
+          "value": 8,
+          "color": "#d8d138"
+        },
+        {
+          "label": "Artifact",
+          "value": 9,
+          "color": "#634c22"
+        },
+        {
+          "label": "Sorcery",
+          "value": 7,
+          "color": "#961818"
+        },
+        {
+          "label": "Instant",
+          "value": 7,
+          "color": "#2081c1"
+        },
+        {
+          "label": "Creature",
+          "value": 32,
+          "color": "#64a61f"
+        }
+      ],
+      "title": "Average Type Distribution"
+    },
+    "links": [
+      {
+        "header": "View",
+        "items": [
+          {
+            "href": "/commanders/the-ur-dragon",
+            "value": "As commander",
+            "current": true
+          },
+          {
+            "href": "/cards/the-ur-dragon",
+            "value": "As card"
+          },
+          {
+            "href": "/average-decks/the-ur-dragon",
+            "value": "Average deck"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "href": "/precon/draconic-domination",
+            "value": "Precon"
+          }
+        ],
+        "separator": true
+      },
+      {
+        "header": "Tags",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/dragons/the-ur-dragon",
+            "value": "Dragons"
+          },
+          {
+            "alt": null,
+            "href": "/tags/flying/the-ur-dragon",
+            "value": "Flying"
+          },
+          {
+            "alt": null,
+            "href": "/tags/shapeshifters/the-ur-dragon",
+            "value": "Shapeshifters"
+          },
+          {
+            "alt": null,
+            "href": "/tags/treasure/the-ur-dragon",
+            "value": "Treasure"
+          },
+          {
+            "alt": null,
+            "href": "/tags/aggro/the-ur-dragon",
+            "value": "Aggro"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/ramp/the-ur-dragon",
+            "value": "Ramp"
+          },
+          {
+            "alt": null,
+            "href": "/tags/legends/the-ur-dragon",
+            "value": "Legends"
+          },
+          {
+            "alt": null,
+            "href": "/tags/combo/the-ur-dragon",
+            "value": "Combo"
+          },
+          {
+            "alt": null,
+            "href": "/tags/big-mana/the-ur-dragon",
+            "value": "Big Mana"
+          },
+          {
+            "alt": null,
+            "href": "/tags/midrange/the-ur-dragon",
+            "value": "Midrange"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/good-stuff/the-ur-dragon",
+            "value": "Good Stuff"
+          },
+          {
+            "alt": null,
+            "href": "/tags/tokens/the-ur-dragon",
+            "value": "Tokens"
+          },
+          {
+            "alt": null,
+            "href": "/tags/extra-combats/the-ur-dragon",
+            "value": "Extra Combats"
+          },
+          {
+            "alt": null,
+            "href": "/tags/historic/the-ur-dragon",
+            "value": "Historic"
+          },
+          {
+            "alt": null,
+            "href": "/tags/burn/the-ur-dragon",
+            "value": "Burn"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/stompy/the-ur-dragon",
+            "value": "Stompy"
+          },
+          {
+            "alt": null,
+            "href": "/tags/plus-1-plus-1-counters/the-ur-dragon",
+            "value": "+1/+1 Counters"
+          },
+          {
+            "alt": null,
+            "href": "/tags/attack-triggers/the-ur-dragon",
+            "value": "Attack Triggers"
+          },
+          {
+            "alt": null,
+            "href": "/tags/artifacts/the-ur-dragon",
+            "value": "Artifacts"
+          },
+          {
+            "alt": null,
+            "href": "/tags/dragons-approach/the-ur-dragon",
+            "value": "Dragon's Approach"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/etb/the-ur-dragon",
+            "value": "ETB"
+          },
+          {
+            "alt": null,
+            "href": "/tags/card-draw/the-ur-dragon",
+            "value": "Card Draw"
+          },
+          {
+            "alt": null,
+            "href": "/tags/clones/the-ur-dragon",
+            "value": "Clones"
+          },
+          {
+            "alt": null,
+            "href": "/tags/multicolor-matters/the-ur-dragon",
+            "value": "Multicolor Matters"
+          },
+          {
+            "alt": null,
+            "href": "/tags/enchantress/the-ur-dragon",
+            "value": "Enchantress"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/toolbox/the-ur-dragon",
+            "value": "Toolbox"
+          },
+          {
+            "alt": null,
+            "href": "/tags/reanimator/the-ur-dragon",
+            "value": "Reanimator"
+          },
+          {
+            "alt": null,
+            "href": "/tags/triggered-abilities/the-ur-dragon",
+            "value": "Triggered Abilities"
+          },
+          {
+            "alt": null,
+            "href": "/tags/commander-matters/the-ur-dragon",
+            "value": "Commander Matters"
+          },
+          {
+            "alt": null,
+            "href": "/tags/tempo/the-ur-dragon",
+            "value": "Tempo"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/control/the-ur-dragon",
+            "value": "Control"
+          },
+          {
+            "alt": null,
+            "href": "/tags/birthing-pod/the-ur-dragon",
+            "value": "Birthing Pod"
+          },
+          {
+            "alt": null,
+            "href": "/tags/power/the-ur-dragon",
+            "value": "Power"
+          },
+          {
+            "alt": null,
+            "href": "/tags/anthems/the-ur-dragon",
+            "value": "Anthems"
+          },
+          {
+            "alt": null,
+            "href": "/tags/lands-matter/the-ur-dragon",
+            "value": "Lands Matter"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/zoo/the-ur-dragon",
+            "value": "Zoo"
+          },
+          {
+            "alt": null,
+            "href": "/tags/guildgates/the-ur-dragon",
+            "value": "Guildgates"
+          },
+          {
+            "alt": null,
+            "href": "/tags/unnatural/the-ur-dragon",
+            "value": "Unnatural"
+          },
+          {
+            "alt": null,
+            "href": "/tags/chaos/the-ur-dragon",
+            "value": "Chaos"
+          },
+          {
+            "alt": null,
+            "href": "/tags/haste/the-ur-dragon",
+            "value": "Haste"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/storm/the-ur-dragon",
+            "value": "Storm"
+          },
+          {
+            "alt": null,
+            "href": "/tags/snow/the-ur-dragon",
+            "value": "Snow"
+          },
+          {
+            "alt": null,
+            "href": "/tags/activated-abilities/the-ur-dragon",
+            "value": "Activated Abilities"
+          },
+          {
+            "alt": null,
+            "href": "/tags/extra-turns/the-ur-dragon",
+            "value": "Extra Turns"
+          },
+          {
+            "alt": null,
+            "href": "/tags/affinity/the-ur-dragon",
+            "value": "Affinity"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/infect/the-ur-dragon",
+            "value": "Infect"
+          },
+          {
+            "alt": null,
+            "href": "/tags/planeswalkers/the-ur-dragon",
+            "value": "Planeswalkers"
+          },
+          {
+            "alt": null,
+            "href": "/tags/cascade/the-ur-dragon",
+            "value": "Cascade"
+          },
+          {
+            "alt": null,
+            "href": "/tags/spellslinger/the-ur-dragon",
+            "value": "Spellslinger"
+          },
+          {
+            "alt": null,
+            "href": "/tags/voltron/the-ur-dragon",
+            "value": "Voltron"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/blink/the-ur-dragon",
+            "value": "Blink"
+          },
+          {
+            "alt": null,
+            "href": "/tags/wheels/the-ur-dragon",
+            "value": "Wheels"
+          },
+          {
+            "alt": null,
+            "href": "/tags/aristocrats/the-ur-dragon",
+            "value": "Aristocrats"
+          },
+          {
+            "alt": null,
+            "href": "/tags/dredge/the-ur-dragon",
+            "value": "Dredge"
+          },
+          {
+            "alt": null,
+            "href": "/tags/dungeon/the-ur-dragon",
+            "value": "Dungeon"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/group-slug/the-ur-dragon",
+            "value": "Group Slug"
+          },
+          {
+            "alt": null,
+            "href": "/tags/slivers/the-ur-dragon",
+            "value": "Slivers"
+          },
+          {
+            "alt": null,
+            "href": "/tags/ad-nauseam/the-ur-dragon",
+            "value": "Ad Nauseam"
+          },
+          {
+            "alt": null,
+            "href": "/tags/lifegain/the-ur-dragon",
+            "value": "Lifegain"
+          },
+          {
+            "alt": null,
+            "href": "/tags/mill/the-ur-dragon",
+            "value": "Mill"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/die-roll/the-ur-dragon",
+            "value": "Die Roll"
+          },
+          {
+            "alt": null,
+            "href": "/tags/graveyard/the-ur-dragon",
+            "value": "Graveyard"
+          },
+          {
+            "alt": null,
+            "href": "/tags/jegantha-companion/the-ur-dragon",
+            "value": "Jegantha Companion"
+          },
+          {
+            "alt": null,
+            "href": "/tags/rock/the-ur-dragon",
+            "value": "Rock"
+          },
+          {
+            "alt": null,
+            "href": "/tags/sneak-attack/the-ur-dragon",
+            "value": "Sneak Attack"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/type-hack/the-ur-dragon",
+            "value": "Type Hack"
+          },
+          {
+            "alt": null,
+            "href": "/tags/minus-1-minus-1-counters/the-ur-dragon",
+            "value": "-1/-1 Counters"
+          },
+          {
+            "alt": null,
+            "href": "/tags/cycling/the-ur-dragon",
+            "value": "Cycling"
+          },
+          {
+            "alt": null,
+            "href": "/tags/exile/the-ur-dragon",
+            "value": "Exile"
+          },
+          {
+            "alt": null,
+            "href": "/tags/hatebears/the-ur-dragon",
+            "value": "Hatebears"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/land-destruction/the-ur-dragon",
+            "value": "Land Destruction"
+          },
+          {
+            "alt": null,
+            "href": "/tags/primal-surge/the-ur-dragon",
+            "value": "Primal Surge"
+          },
+          {
+            "alt": null,
+            "href": "/tags/stax/the-ur-dragon",
+            "value": "Stax"
+          },
+          {
+            "alt": null,
+            "href": "/tags/counterspells/the-ur-dragon",
+            "value": "Counterspells"
+          },
+          {
+            "alt": null,
+            "href": "/tags/discard/the-ur-dragon",
+            "value": "Discard"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/monarch/the-ur-dragon",
+            "value": "Monarch"
+          },
+          {
+            "alt": null,
+            "href": "/tags/spell-copy/the-ur-dragon",
+            "value": "Spell Copy"
+          },
+          {
+            "alt": null,
+            "href": "/tags/auras/the-ur-dragon",
+            "value": "Auras"
+          },
+          {
+            "alt": null,
+            "href": "/tags/battles/the-ur-dragon",
+            "value": "Battles"
+          },
+          {
+            "alt": null,
+            "href": "/tags/elders/the-ur-dragon",
+            "value": "Elders"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/equipment/the-ur-dragon",
+            "value": "Equipment"
+          },
+          {
+            "alt": null,
+            "href": "/tags/party/the-ur-dragon",
+            "value": "Party"
+          },
+          {
+            "alt": null,
+            "href": "/tags/pillow-fort/the-ur-dragon",
+            "value": "Pillow Fort"
+          },
+          {
+            "alt": null,
+            "href": "/tags/cheerios/the-ur-dragon",
+            "value": "Cheerios"
+          },
+          {
+            "alt": null,
+            "href": "/tags/clues/the-ur-dragon",
+            "value": "Clues"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/color-hack/the-ur-dragon",
+            "value": "Color Hack"
+          },
+          {
+            "alt": null,
+            "href": "/tags/discover/the-ur-dragon",
+            "value": "Discover"
+          },
+          {
+            "alt": null,
+            "href": "/tags/modular/the-ur-dragon",
+            "value": "Modular"
+          },
+          {
+            "alt": null,
+            "href": "/tags/pingers/the-ur-dragon",
+            "value": "Pingers"
+          },
+          {
+            "alt": null,
+            "href": "/tags/populate/the-ur-dragon",
+            "value": "Populate"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/topdeck/the-ur-dragon",
+            "value": "Topdeck"
+          },
+          {
+            "alt": null,
+            "href": "/tags/toughness-matters/the-ur-dragon",
+            "value": "Toughness Matters"
+          },
+          {
+            "alt": null,
+            "href": "/tags/x-spells/the-ur-dragon",
+            "value": "X Spells"
+          },
+          {
+            "alt": null,
+            "href": "/tags/adventures/the-ur-dragon",
+            "value": "Adventures"
+          },
+          {
+            "alt": null,
+            "href": "/tags/attractions/the-ur-dragon",
+            "value": "Attractions"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/cantrips/the-ur-dragon",
+            "value": "Cantrips"
+          },
+          {
+            "alt": null,
+            "href": "/tags/defenders/the-ur-dragon",
+            "value": "Defenders"
+          },
+          {
+            "alt": null,
+            "href": "/tags/delver/the-ur-dragon",
+            "value": "Delver"
+          },
+          {
+            "alt": null,
+            "href": "/tags/devotion/the-ur-dragon",
+            "value": "Devotion"
+          },
+          {
+            "alt": null,
+            "href": "/tags/donate/the-ur-dragon",
+            "value": "Donate"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/dwarves/the-ur-dragon",
+            "value": "Dwarves"
+          },
+          {
+            "alt": null,
+            "href": "/tags/flash/the-ur-dragon",
+            "value": "Flash"
+          },
+          {
+            "alt": null,
+            "href": "/tags/glass-cannon/the-ur-dragon",
+            "value": "Glass Cannon"
+          },
+          {
+            "alt": null,
+            "href": "/tags/gods/the-ur-dragon",
+            "value": "Gods"
+          },
+          {
+            "alt": null,
+            "href": "/tags/group-hug/the-ur-dragon",
+            "value": "Group Hug"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/keruga-companion/the-ur-dragon",
+            "value": "Keruga Companion"
+          },
+          {
+            "alt": null,
+            "href": "/tags/knights/the-ur-dragon",
+            "value": "Knights"
+          },
+          {
+            "alt": null,
+            "href": "/tags/merfolk/the-ur-dragon",
+            "value": "Merfolk"
+          },
+          {
+            "alt": null,
+            "href": "/tags/morph/the-ur-dragon",
+            "value": "Morph"
+          },
+          {
+            "alt": null,
+            "href": "/tags/mutate/the-ur-dragon",
+            "value": "Mutate"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/obosh-companion/the-ur-dragon",
+            "value": "Obosh Companion"
+          },
+          {
+            "alt": null,
+            "href": "/tags/self-damage/the-ur-dragon",
+            "value": "Self-Damage"
+          },
+          {
+            "alt": null,
+            "href": "/tags/self-mill/the-ur-dragon",
+            "value": "Self-Mill"
+          },
+          {
+            "alt": null,
+            "href": "/tags/spirits/the-ur-dragon",
+            "value": "Spirits"
+          },
+          {
+            "alt": null,
+            "href": "/tags/theft/the-ur-dragon",
+            "value": "Theft"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/unblockable/the-ur-dragon",
+            "value": "Unblockable"
+          },
+          {
+            "alt": null,
+            "href": "/tags/weenies/the-ur-dragon",
+            "value": "Weenies"
+          },
+          {
+            "alt": null,
+            "href": "/tags/aikido/the-ur-dragon",
+            "value": "Aikido"
+          },
+          {
+            "alt": null,
+            "href": "/tags/amass/the-ur-dragon",
+            "value": "Amass"
+          },
+          {
+            "alt": null,
+            "href": "/tags/angels/the-ur-dragon",
+            "value": "Angels"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/apes/the-ur-dragon",
+            "value": "Apes"
+          },
+          {
+            "alt": null,
+            "href": "/tags/avatars/the-ur-dragon",
+            "value": "Avatars"
+          },
+          {
+            "alt": null,
+            "href": "/tags/blue-moon/the-ur-dragon",
+            "value": "Blue Moon"
+          },
+          {
+            "alt": null,
+            "href": "/tags/bounce/the-ur-dragon",
+            "value": "Bounce"
+          },
+          {
+            "alt": null,
+            "href": "/tags/cats/the-ur-dragon",
+            "value": "Cats"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/coin-flip/the-ur-dragon",
+            "value": "Coin Flip"
+          },
+          {
+            "alt": null,
+            "href": "/tags/craft/the-ur-dragon",
+            "value": "Craft"
+          },
+          {
+            "alt": null,
+            "href": "/tags/deathtouch/the-ur-dragon",
+            "value": "Deathtouch"
+          },
+          {
+            "alt": null,
+            "href": "/tags/dinosaurs/the-ur-dragon",
+            "value": "Dinosaurs"
+          },
+          {
+            "alt": null,
+            "href": "/tags/dogs/the-ur-dragon",
+            "value": "Dogs"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/drakes/the-ur-dragon",
+            "value": "Drakes"
+          },
+          {
+            "alt": null,
+            "href": "/tags/druids/the-ur-dragon",
+            "value": "Druids"
+          },
+          {
+            "alt": null,
+            "href": "/tags/eggs/the-ur-dragon",
+            "value": "Eggs"
+          },
+          {
+            "alt": null,
+            "href": "/tags/eldrazi/the-ur-dragon",
+            "value": "Eldrazi"
+          },
+          {
+            "alt": null,
+            "href": "/tags/elementals/the-ur-dragon",
+            "value": "Elementals"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/elves/the-ur-dragon",
+            "value": "Elves"
+          },
+          {
+            "alt": null,
+            "href": "/tags/energy/the-ur-dragon",
+            "value": "Energy"
+          },
+          {
+            "alt": null,
+            "href": "/tags/extra-upkeeps/the-ur-dragon",
+            "value": "Extra Upkeeps"
+          },
+          {
+            "alt": null,
+            "href": "/tags/fight/the-ur-dragon",
+            "value": "Fight"
+          },
+          {
+            "alt": null,
+            "href": "/tags/forced-combat/the-ur-dragon",
+            "value": "Forced Combat"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/frogs/the-ur-dragon",
+            "value": "Frogs"
+          },
+          {
+            "alt": null,
+            "href": "/tags/goats/the-ur-dragon",
+            "value": "Goats"
+          },
+          {
+            "alt": null,
+            "href": "/tags/goblins/the-ur-dragon",
+            "value": "Goblins"
+          },
+          {
+            "alt": null,
+            "href": "/tags/horses/the-ur-dragon",
+            "value": "Horses"
+          },
+          {
+            "alt": null,
+            "href": "/tags/humans/the-ur-dragon",
+            "value": "Humans"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/impulse-draw/the-ur-dragon",
+            "value": "Impulse Draw"
+          },
+          {
+            "alt": null,
+            "href": "/tags/indestructible/the-ur-dragon",
+            "value": "Indestructible"
+          },
+          {
+            "alt": null,
+            "href": "/tags/keywords/the-ur-dragon",
+            "value": "Keywords"
+          },
+          {
+            "alt": null,
+            "href": "/tags/landfall/the-ur-dragon",
+            "value": "Landfall"
+          },
+          {
+            "alt": null,
+            "href": "/tags/lizards/the-ur-dragon",
+            "value": "Lizards"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/looting/the-ur-dragon",
+            "value": "Looting"
+          },
+          {
+            "alt": null,
+            "href": "/tags/myr/the-ur-dragon",
+            "value": "Myr"
+          },
+          {
+            "alt": null,
+            "href": "/tags/ninjas/the-ur-dragon",
+            "value": "Ninjas"
+          },
+          {
+            "alt": null,
+            "href": "/tags/old-school/the-ur-dragon",
+            "value": "Old School"
+          },
+          {
+            "alt": null,
+            "href": "/tags/peasants/the-ur-dragon",
+            "value": "Peasants"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/persistent-petitioners/the-ur-dragon",
+            "value": "Persistent Petitioners"
+          },
+          {
+            "alt": null,
+            "href": "/tags/politics/the-ur-dragon",
+            "value": "Politics"
+          },
+          {
+            "alt": null,
+            "href": "/tags/praetors/the-ur-dragon",
+            "value": "Praetors"
+          },
+          {
+            "alt": null,
+            "href": "/tags/prison/the-ur-dragon",
+            "value": "Prison"
+          },
+          {
+            "alt": null,
+            "href": "/tags/proliferate/the-ur-dragon",
+            "value": "Proliferate"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/rat-colony/the-ur-dragon",
+            "value": "Rat Colony"
+          },
+          {
+            "alt": null,
+            "href": "/tags/relentless-rats/the-ur-dragon",
+            "value": "Relentless Rats"
+          },
+          {
+            "alt": null,
+            "href": "/tags/saboteurs/the-ur-dragon",
+            "value": "Saboteurs"
+          },
+          {
+            "alt": null,
+            "href": "/tags/sacrifice/the-ur-dragon",
+            "value": "Sacrifice"
+          },
+          {
+            "alt": null,
+            "href": "/tags/sagas/the-ur-dragon",
+            "value": "Sagas"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/scarecrows/the-ur-dragon",
+            "value": "Scarecrows"
+          },
+          {
+            "alt": null,
+            "href": "/tags/self-destruct/the-ur-dragon",
+            "value": "Self-Destruct"
+          },
+          {
+            "alt": null,
+            "href": "/tags/self-discard/the-ur-dragon",
+            "value": "Self-Discard"
+          },
+          {
+            "alt": null,
+            "href": "/tags/shamans/the-ur-dragon",
+            "value": "Shamans"
+          },
+          {
+            "alt": null,
+            "href": "/tags/shrines/the-ur-dragon",
+            "value": "Shrines"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/soldiers/the-ur-dragon",
+            "value": "Soldiers"
+          },
+          {
+            "alt": null,
+            "href": "/tags/sphinxes/the-ur-dragon",
+            "value": "Sphinxes"
+          },
+          {
+            "alt": null,
+            "href": "/tags/squirrels/the-ur-dragon",
+            "value": "Squirrels"
+          },
+          {
+            "alt": null,
+            "href": "/tags/stoneblade/the-ur-dragon",
+            "value": "Stoneblade"
+          },
+          {
+            "alt": null,
+            "href": "/tags/tap-untap/the-ur-dragon",
+            "value": "Tap / Untap"
+          }
+        ]
+      },
+      {
+        "header": "",
+        "items": [
+          {
+            "alt": null,
+            "href": "/tags/tron/the-ur-dragon",
+            "value": "Tron"
+          },
+          {
+            "alt": null,
+            "href": "/tags/vehicles/the-ur-dragon",
+            "value": "Vehicles"
+          },
+          {
+            "alt": null,
+            "href": "/tags/wizards/the-ur-dragon",
+            "value": "Wizards"
+          },
+          {
+            "alt": null,
+            "href": "/tags/wraiths/the-ur-dragon",
+            "value": "Wraiths"
+          }
+        ]
+      },
+      {
+        "header": "Links",
+        "items": [
+          {
+            "external": true,
+            "href": "https://scryfall.com/card/cmm/361/the-ur-dragon?utm_source=api",
+            "value": "Scryfall"
+          }
+        ]
+      }
+    ],
+    "taglinks": [
+      {
+        "count": 8802,
+        "slug": "dragons",
+        "value": "Dragons"
+      },
+      {
+        "count": 1171,
+        "slug": "flying",
+        "value": "Flying"
+      },
+      {
+        "count": 736,
+        "slug": "shapeshifters",
+        "value": "Shapeshifters"
+      },
+      {
+        "count": 573,
+        "slug": "treasure",
+        "value": "Treasure"
+      },
+      {
+        "count": 548,
+        "slug": "aggro",
+        "value": "Aggro"
+      },
+      {
+        "count": 492,
+        "slug": "ramp",
+        "value": "Ramp"
+      },
+      {
+        "count": 328,
+        "slug": "legends",
+        "value": "Legends"
+      },
+      {
+        "count": 281,
+        "slug": "combo",
+        "value": "Combo"
+      },
+      {
+        "count": 263,
+        "slug": "big-mana",
+        "value": "Big Mana"
+      },
+      {
+        "count": 236,
+        "slug": "midrange",
+        "value": "Midrange"
+      },
+      {
+        "count": 210,
+        "slug": "good-stuff",
+        "value": "Good Stuff"
+      },
+      {
+        "count": 204,
+        "slug": "tokens",
+        "value": "Tokens"
+      },
+      {
+        "count": 138,
+        "slug": "extra-combats",
+        "value": "Extra Combats"
+      },
+      {
+        "count": 108,
+        "slug": "historic",
+        "value": "Historic"
+      },
+      {
+        "count": 90,
+        "slug": "burn",
+        "value": "Burn"
+      },
+      {
+        "count": 68,
+        "slug": "stompy",
+        "value": "Stompy"
+      },
+      {
+        "count": 66,
+        "slug": "plus-1-plus-1-counters",
+        "value": "+1/+1 Counters"
+      },
+      {
+        "count": 62,
+        "slug": "attack-triggers",
+        "value": "Attack Triggers"
+      },
+      {
+        "count": 61,
+        "slug": "artifacts",
+        "value": "Artifacts"
+      },
+      {
+        "count": 54,
+        "slug": "dragons-approach",
+        "value": "Dragon's Approach"
+      },
+      {
+        "count": 48,
+        "slug": "etb",
+        "value": "ETB"
+      },
+      {
+        "count": 45,
+        "slug": "card-draw",
+        "value": "Card Draw"
+      },
+      {
+        "count": 44,
+        "slug": "clones",
+        "value": "Clones"
+      },
+      {
+        "count": 43,
+        "slug": "multicolor-matters",
+        "value": "Multicolor Matters"
+      },
+      {
+        "count": 41,
+        "slug": "enchantress",
+        "value": "Enchantress"
+      },
+      {
+        "count": 41,
+        "slug": "toolbox",
+        "value": "Toolbox"
+      },
+      {
+        "count": 40,
+        "slug": "reanimator",
+        "value": "Reanimator"
+      },
+      {
+        "count": 39,
+        "slug": "triggered-abilities",
+        "value": "Triggered Abilities"
+      },
+      {
+        "count": 37,
+        "slug": "commander-matters",
+        "value": "Commander Matters"
+      },
+      {
+        "count": 36,
+        "slug": "tempo",
+        "value": "Tempo"
+      },
+      {
+        "count": 35,
+        "slug": "control",
+        "value": "Control"
+      },
+      {
+        "count": 34,
+        "slug": "birthing-pod",
+        "value": "Birthing Pod"
+      },
+      {
+        "count": 31,
+        "slug": "power",
+        "value": "Power"
+      },
+      {
+        "count": 29,
+        "slug": "anthems",
+        "value": "Anthems"
+      },
+      {
+        "count": 29,
+        "slug": "lands-matter",
+        "value": "Lands Matter"
+      },
+      {
+        "count": 28,
+        "slug": "zoo",
+        "value": "Zoo"
+      },
+      {
+        "count": 21,
+        "slug": "guildgates",
+        "value": "Guildgates"
+      },
+      {
+        "count": 20,
+        "slug": "unnatural",
+        "value": "Unnatural"
+      },
+      {
+        "count": 19,
+        "slug": "chaos",
+        "value": "Chaos"
+      },
+      {
+        "count": 19,
+        "slug": "haste",
+        "value": "Haste"
+      },
+      {
+        "count": 19,
+        "slug": "storm",
+        "value": "Storm"
+      },
+      {
+        "count": 18,
+        "slug": "snow",
+        "value": "Snow"
+      },
+      {
+        "count": 17,
+        "slug": "activated-abilities",
+        "value": "Activated Abilities"
+      },
+      {
+        "count": 17,
+        "slug": "extra-turns",
+        "value": "Extra Turns"
+      },
+      {
+        "count": 15,
+        "slug": "affinity",
+        "value": "Affinity"
+      },
+      {
+        "count": 14,
+        "slug": "infect",
+        "value": "Infect"
+      },
+      {
+        "count": 14,
+        "slug": "planeswalkers",
+        "value": "Planeswalkers"
+      },
+      {
+        "count": 13,
+        "slug": "cascade",
+        "value": "Cascade"
+      },
+      {
+        "count": 13,
+        "slug": "spellslinger",
+        "value": "Spellslinger"
+      },
+      {
+        "count": 13,
+        "slug": "voltron",
+        "value": "Voltron"
+      },
+      {
+        "count": 11,
+        "slug": "blink",
+        "value": "Blink"
+      },
+      {
+        "count": 11,
+        "slug": "wheels",
+        "value": "Wheels"
+      },
+      {
+        "count": 9,
+        "slug": "aristocrats",
+        "value": "Aristocrats"
+      },
+      {
+        "count": 9,
+        "slug": "dredge",
+        "value": "Dredge"
+      },
+      {
+        "count": 9,
+        "slug": "dungeon",
+        "value": "Dungeon"
+      },
+      {
+        "count": 9,
+        "slug": "group-slug",
+        "value": "Group Slug"
+      },
+      {
+        "count": 9,
+        "slug": "slivers",
+        "value": "Slivers"
+      },
+      {
+        "count": 8,
+        "slug": "ad-nauseam",
+        "value": "Ad Nauseam"
+      },
+      {
+        "count": 8,
+        "slug": "lifegain",
+        "value": "Lifegain"
+      },
+      {
+        "count": 8,
+        "slug": "mill",
+        "value": "Mill"
+      },
+      {
+        "count": 7,
+        "slug": "die-roll",
+        "value": "Die Roll"
+      },
+      {
+        "count": 7,
+        "slug": "graveyard",
+        "value": "Graveyard"
+      },
+      {
+        "count": 7,
+        "slug": "jegantha-companion",
+        "value": "Jegantha Companion"
+      },
+      {
+        "count": 7,
+        "slug": "rock",
+        "value": "Rock"
+      },
+      {
+        "count": 7,
+        "slug": "sneak-attack",
+        "value": "Sneak Attack"
+      },
+      {
+        "count": 7,
+        "slug": "type-hack",
+        "value": "Type Hack"
+      },
+      {
+        "count": 6,
+        "slug": "minus-1-minus-1-counters",
+        "value": "-1/-1 Counters"
+      },
+      {
+        "count": 6,
+        "slug": "cycling",
+        "value": "Cycling"
+      },
+      {
+        "count": 6,
+        "slug": "exile",
+        "value": "Exile"
+      },
+      {
+        "count": 6,
+        "slug": "hatebears",
+        "value": "Hatebears"
+      },
+      {
+        "count": 6,
+        "slug": "land-destruction",
+        "value": "Land Destruction"
+      },
+      {
+        "count": 6,
+        "slug": "primal-surge",
+        "value": "Primal Surge"
+      },
+      {
+        "count": 6,
+        "slug": "stax",
+        "value": "Stax"
+      },
+      {
+        "count": 5,
+        "slug": "counterspells",
+        "value": "Counterspells"
+      },
+      {
+        "count": 5,
+        "slug": "discard",
+        "value": "Discard"
+      },
+      {
+        "count": 5,
+        "slug": "monarch",
+        "value": "Monarch"
+      },
+      {
+        "count": 5,
+        "slug": "spell-copy",
+        "value": "Spell Copy"
+      },
+      {
+        "count": 4,
+        "slug": "auras",
+        "value": "Auras"
+      },
+      {
+        "count": 4,
+        "slug": "battles",
+        "value": "Battles"
+      },
+      {
+        "count": 4,
+        "slug": "elders",
+        "value": "Elders"
+      },
+      {
+        "count": 4,
+        "slug": "equipment",
+        "value": "Equipment"
+      },
+      {
+        "count": 4,
+        "slug": "party",
+        "value": "Party"
+      },
+      {
+        "count": 4,
+        "slug": "pillow-fort",
+        "value": "Pillow Fort"
+      },
+      {
+        "count": 3,
+        "slug": "cheerios",
+        "value": "Cheerios"
+      },
+      {
+        "count": 3,
+        "slug": "clues",
+        "value": "Clues"
+      },
+      {
+        "count": 3,
+        "slug": "color-hack",
+        "value": "Color Hack"
+      },
+      {
+        "count": 3,
+        "slug": "discover",
+        "value": "Discover"
+      },
+      {
+        "count": 3,
+        "slug": "modular",
+        "value": "Modular"
+      },
+      {
+        "count": 3,
+        "slug": "pingers",
+        "value": "Pingers"
+      },
+      {
+        "count": 3,
+        "slug": "populate",
+        "value": "Populate"
+      },
+      {
+        "count": 3,
+        "slug": "topdeck",
+        "value": "Topdeck"
+      },
+      {
+        "count": 3,
+        "slug": "toughness-matters",
+        "value": "Toughness Matters"
+      },
+      {
+        "count": 3,
+        "slug": "x-spells",
+        "value": "X Spells"
+      },
+      {
+        "count": 2,
+        "slug": "adventures",
+        "value": "Adventures"
+      },
+      {
+        "count": 2,
+        "slug": "attractions",
+        "value": "Attractions"
+      },
+      {
+        "count": 2,
+        "slug": "cantrips",
+        "value": "Cantrips"
+      },
+      {
+        "count": 2,
+        "slug": "defenders",
+        "value": "Defenders"
+      },
+      {
+        "count": 2,
+        "slug": "delver",
+        "value": "Delver"
+      },
+      {
+        "count": 2,
+        "slug": "devotion",
+        "value": "Devotion"
+      },
+      {
+        "count": 2,
+        "slug": "donate",
+        "value": "Donate"
+      },
+      {
+        "count": 2,
+        "slug": "dwarves",
+        "value": "Dwarves"
+      },
+      {
+        "count": 2,
+        "slug": "flash",
+        "value": "Flash"
+      },
+      {
+        "count": 2,
+        "slug": "glass-cannon",
+        "value": "Glass Cannon"
+      },
+      {
+        "count": 2,
+        "slug": "gods",
+        "value": "Gods"
+      },
+      {
+        "count": 2,
+        "slug": "group-hug",
+        "value": "Group Hug"
+      },
+      {
+        "count": 2,
+        "slug": "keruga-companion",
+        "value": "Keruga Companion"
+      },
+      {
+        "count": 2,
+        "slug": "knights",
+        "value": "Knights"
+      },
+      {
+        "count": 2,
+        "slug": "merfolk",
+        "value": "Merfolk"
+      },
+      {
+        "count": 2,
+        "slug": "morph",
+        "value": "Morph"
+      },
+      {
+        "count": 2,
+        "slug": "mutate",
+        "value": "Mutate"
+      },
+      {
+        "count": 2,
+        "slug": "obosh-companion",
+        "value": "Obosh Companion"
+      },
+      {
+        "count": 2,
+        "slug": "self-damage",
+        "value": "Self-Damage"
+      },
+      {
+        "count": 2,
+        "slug": "self-mill",
+        "value": "Self-Mill"
+      },
+      {
+        "count": 2,
+        "slug": "spirits",
+        "value": "Spirits"
+      },
+      {
+        "count": 2,
+        "slug": "theft",
+        "value": "Theft"
+      },
+      {
+        "count": 2,
+        "slug": "unblockable",
+        "value": "Unblockable"
+      },
+      {
+        "count": 2,
+        "slug": "weenies",
+        "value": "Weenies"
+      },
+      {
+        "count": 1,
+        "slug": "aikido",
+        "value": "Aikido"
+      },
+      {
+        "count": 1,
+        "slug": "amass",
+        "value": "Amass"
+      },
+      {
+        "count": 1,
+        "slug": "angels",
+        "value": "Angels"
+      },
+      {
+        "count": 1,
+        "slug": "apes",
+        "value": "Apes"
+      },
+      {
+        "count": 1,
+        "slug": "avatars",
+        "value": "Avatars"
+      },
+      {
+        "count": 1,
+        "slug": "blue-moon",
+        "value": "Blue Moon"
+      },
+      {
+        "count": 1,
+        "slug": "bounce",
+        "value": "Bounce"
+      },
+      {
+        "count": 1,
+        "slug": "cats",
+        "value": "Cats"
+      },
+      {
+        "count": 1,
+        "slug": "coin-flip",
+        "value": "Coin Flip"
+      },
+      {
+        "count": 1,
+        "slug": "craft",
+        "value": "Craft"
+      },
+      {
+        "count": 1,
+        "slug": "deathtouch",
+        "value": "Deathtouch"
+      },
+      {
+        "count": 1,
+        "slug": "dinosaurs",
+        "value": "Dinosaurs"
+      },
+      {
+        "count": 1,
+        "slug": "dogs",
+        "value": "Dogs"
+      },
+      {
+        "count": 1,
+        "slug": "drakes",
+        "value": "Drakes"
+      },
+      {
+        "count": 1,
+        "slug": "druids",
+        "value": "Druids"
+      },
+      {
+        "count": 1,
+        "slug": "eggs",
+        "value": "Eggs"
+      },
+      {
+        "count": 1,
+        "slug": "eldrazi",
+        "value": "Eldrazi"
+      },
+      {
+        "count": 1,
+        "slug": "elementals",
+        "value": "Elementals"
+      },
+      {
+        "count": 1,
+        "slug": "elves",
+        "value": "Elves"
+      },
+      {
+        "count": 1,
+        "slug": "energy",
+        "value": "Energy"
+      },
+      {
+        "count": 1,
+        "slug": "extra-upkeeps",
+        "value": "Extra Upkeeps"
+      },
+      {
+        "count": 1,
+        "slug": "fight",
+        "value": "Fight"
+      },
+      {
+        "count": 1,
+        "slug": "forced-combat",
+        "value": "Forced Combat"
+      },
+      {
+        "count": 1,
+        "slug": "frogs",
+        "value": "Frogs"
+      },
+      {
+        "count": 1,
+        "slug": "goats",
+        "value": "Goats"
+      },
+      {
+        "count": 1,
+        "slug": "goblins",
+        "value": "Goblins"
+      },
+      {
+        "count": 1,
+        "slug": "horses",
+        "value": "Horses"
+      },
+      {
+        "count": 1,
+        "slug": "humans",
+        "value": "Humans"
+      },
+      {
+        "count": 1,
+        "slug": "impulse-draw",
+        "value": "Impulse Draw"
+      },
+      {
+        "count": 1,
+        "slug": "indestructible",
+        "value": "Indestructible"
+      },
+      {
+        "count": 1,
+        "slug": "keywords",
+        "value": "Keywords"
+      },
+      {
+        "count": 1,
+        "slug": "landfall",
+        "value": "Landfall"
+      },
+      {
+        "count": 1,
+        "slug": "lizards",
+        "value": "Lizards"
+      },
+      {
+        "count": 1,
+        "slug": "looting",
+        "value": "Looting"
+      },
+      {
+        "count": 1,
+        "slug": "myr",
+        "value": "Myr"
+      },
+      {
+        "count": 1,
+        "slug": "ninjas",
+        "value": "Ninjas"
+      },
+      {
+        "count": 1,
+        "slug": "old-school",
+        "value": "Old School"
+      },
+      {
+        "count": 1,
+        "slug": "peasants",
+        "value": "Peasants"
+      },
+      {
+        "count": 1,
+        "slug": "persistent-petitioners",
+        "value": "Persistent Petitioners"
+      },
+      {
+        "count": 1,
+        "slug": "politics",
+        "value": "Politics"
+      },
+      {
+        "count": 1,
+        "slug": "praetors",
+        "value": "Praetors"
+      },
+      {
+        "count": 1,
+        "slug": "prison",
+        "value": "Prison"
+      },
+      {
+        "count": 1,
+        "slug": "proliferate",
+        "value": "Proliferate"
+      },
+      {
+        "count": 1,
+        "slug": "rat-colony",
+        "value": "Rat Colony"
+      },
+      {
+        "count": 1,
+        "slug": "relentless-rats",
+        "value": "Relentless Rats"
+      },
+      {
+        "count": 1,
+        "slug": "saboteurs",
+        "value": "Saboteurs"
+      },
+      {
+        "count": 1,
+        "slug": "sacrifice",
+        "value": "Sacrifice"
+      },
+      {
+        "count": 1,
+        "slug": "sagas",
+        "value": "Sagas"
+      },
+      {
+        "count": 1,
+        "slug": "scarecrows",
+        "value": "Scarecrows"
+      },
+      {
+        "count": 1,
+        "slug": "self-destruct",
+        "value": "Self-Destruct"
+      },
+      {
+        "count": 1,
+        "slug": "self-discard",
+        "value": "Self-Discard"
+      },
+      {
+        "count": 1,
+        "slug": "shamans",
+        "value": "Shamans"
+      },
+      {
+        "count": 1,
+        "slug": "shrines",
+        "value": "Shrines"
+      },
+      {
+        "count": 1,
+        "slug": "soldiers",
+        "value": "Soldiers"
+      },
+      {
+        "count": 1,
+        "slug": "sphinxes",
+        "value": "Sphinxes"
+      },
+      {
+        "count": 1,
+        "slug": "squirrels",
+        "value": "Squirrels"
+      },
+      {
+        "count": 1,
+        "slug": "stoneblade",
+        "value": "Stoneblade"
+      },
+      {
+        "count": 1,
+        "slug": "tap-untap",
+        "value": "Tap / Untap"
+      },
+      {
+        "count": 1,
+        "slug": "tron",
+        "value": "Tron"
+      },
+      {
+        "count": 1,
+        "slug": "vehicles",
+        "value": "Vehicles"
+      },
+      {
+        "count": 1,
+        "slug": "wizards",
+        "value": "Wizards"
+      },
+      {
+        "count": 1,
+        "slug": "wraiths",
+        "value": "Wraiths"
+      }
+    ],
+    "mana_curve": {
+      "1": 5,
+      "2": 11,
+      "3": 13,
+      "4": 4,
+      "5": 11,
+      "6": 9,
+      "7": 8,
+      "8": 2,
+      "9": 1
+    },
+    "rank_over_time": {
+      "2024-04-01": {
+        "commander_count": 384,
+        "perc_of_decks_overall": 0.543,
+        "perc_of_decks_overall_ma": 0.521,
+        "rank": 7,
+        "rank_ma": 6
+      },
+      "2024-05-01": {
+        "commander_count": 866,
+        "perc_of_decks_overall": 0.499,
+        "perc_of_decks_overall_ma": 0.522,
+        "rank": 4,
+        "rank_ma": 6
+      },
+      "2024-06-01": {
+        "commander_count": 914,
+        "perc_of_decks_overall": 0.523,
+        "perc_of_decks_overall_ma": 0.496,
+        "rank": 8,
+        "rank_ma": 7
+      },
+      "2024-07-01": {
+        "commander_count": 969,
+        "perc_of_decks_overall": 0.466,
+        "perc_of_decks_overall_ma": 0.487,
+        "rank": 9,
+        "rank_ma": 11
+      },
+      "2024-08-01": {
+        "commander_count": 1077,
+        "perc_of_decks_overall": 0.472,
+        "perc_of_decks_overall_ma": 0.468,
+        "rank": 15,
+        "rank_ma": 11
+      },
+      "2024-09-01": {
+        "commander_count": 1007,
+        "perc_of_decks_overall": 0.467,
+        "perc_of_decks_overall_ma": 0.474,
+        "rank": 9,
+        "rank_ma": 11
+      },
+      "2024-10-01": {
+        "commander_count": 1186,
+        "perc_of_decks_overall": 0.484,
+        "perc_of_decks_overall_ma": 0.475,
+        "rank": 8,
+        "rank_ma": 10
+      },
+      "2024-11-01": {
+        "commander_count": 1030,
+        "perc_of_decks_overall": 0.474,
+        "perc_of_decks_overall_ma": 0.476,
+        "rank": 12,
+        "rank_ma": 9
+      },
+      "2024-12-01": {
+        "commander_count": 1004,
+        "perc_of_decks_overall": 0.469,
+        "perc_of_decks_overall_ma": 0.473,
+        "rank": 6,
+        "rank_ma": 8
+      },
+      "2025-01-01": {
+        "commander_count": 1060,
+        "perc_of_decks_overall": 0.477,
+        "perc_of_decks_overall_ma": 0.478,
+        "rank": 5,
+        "rank_ma": 6
+      },
+      "2025-02-01": {
+        "commander_count": 1711,
+        "perc_of_decks_overall": 0.489,
+        "perc_of_decks_overall_ma": 0.527,
+        "rank": 8,
+        "rank_ma": 5
+      },
+      "2025-03-01": {
+        "commander_count": 2436,
+        "perc_of_decks_overall": 0.614,
+        "perc_of_decks_overall_ma": 0.709,
+        "rank": 3,
+        "rank_ma": 5
+      },
+      "2025-04-01": {
+        "commander_count": 3726,
+        "perc_of_decks_overall": 1.025,
+        "perc_of_decks_overall_ma": 0.775,
+        "rank": 3,
+        "rank_ma": 3
+      },
+      "2025-05-01": {
+        "commander_count": 2615,
+        "perc_of_decks_overall": 0.686,
+        "perc_of_decks_overall_ma": 0.741,
+        "rank": 2,
+        "rank_ma": 6
+      },
+      "2025-06-01": {
+        "commander_count": 1807,
+        "perc_of_decks_overall": 0.513,
+        "perc_of_decks_overall_ma": 0.563,
+        "rank": 13,
+        "rank_ma": 9
+      },
+      "2025-07-01": {
+        "commander_count": 1845,
+        "perc_of_decks_overall": 0.492,
+        "perc_of_decks_overall_ma": 0.498,
+        "rank": 12,
+        "rank_ma": 11
+      },
+      "2025-08-01": {
+        "commander_count": 1945,
+        "perc_of_decks_overall": 0.491,
+        "perc_of_decks_overall_ma": 0.498,
+        "rank": 8,
+        "rank_ma": 9
+      },
+      "2025-09-01": {
+        "commander_count": 1858,
+        "perc_of_decks_overall": 0.511,
+        "perc_of_decks_overall_ma": 0.495,
+        "rank": 6,
+        "rank_ma": 6
+      },
+      "2025-10-01": {
+        "commander_count": 1919,
+        "perc_of_decks_overall": 0.482,
+        "perc_of_decks_overall_ma": 0.468,
+        "rank": 5,
+        "rank_ma": 8
+      },
+      "2025-11-01": {
+        "commander_count": 1701,
+        "perc_of_decks_overall": 0.41,
+        "perc_of_decks_overall_ma": 0.46,
+        "rank": 13,
+        "rank_ma": 8
+      },
+      "2025-12-01": {
+        "commander_count": 2161,
+        "perc_of_decks_overall": 0.489,
+        "perc_of_decks_overall_ma": 0.479,
+        "rank": 6,
+        "rank_ma": 9
+      },
+      "2026-01-01": {
+        "commander_count": 2980,
+        "perc_of_decks_overall": 0.538,
+        "perc_of_decks_overall_ma": 0.52,
+        "rank": 8,
+        "rank_ma": 7
+      },
+      "2026-02-01": {
+        "commander_count": 3252,
+        "perc_of_decks_overall": 0.535,
+        "perc_of_decks_overall_ma": 0.533,
+        "rank": 7,
+        "rank_ma": 8
+      },
+      "2026-03-01": {
+        "commander_count": 86,
+        "perc_of_decks_overall": 0.528,
+        "perc_of_decks_overall_ma": 0.531,
+        "rank": 8,
+        "rank_ma": 8
+      }
+    },
+    "combocounts": [
+      {
+        "value": "Dragon Tempest + Ancient Gold Dragon",
+        "alt": "Dragon Tempest + Ancient Gold Dragon",
+        "href": "/combos/boros/2855-5982"
+      },
+      {
+        "value": "Miirym, Sentinel Wyrm + Bladewing the Risen + Terror of the Peaks",
+        "alt": "Miirym, Sentinel Wyrm + Bladewing the Risen + Terror of the Peaks",
+        "href": "/combos/glint-eye/380-1110-3362"
+      },
+      {
+        "value": "Old Gnawbone + Hellkite Charger",
+        "alt": "Old Gnawbone + Hellkite Charger",
+        "href": "/combos/gruul/1800-3398"
+      },
+      {
+        "value": "See More...",
+        "alt": "See More...",
+        "href": "/combos/the-ur-dragon"
+      }
+    ],
+    "articles": [
+      {
+        "alt": "Article",
+        "date": "Apr 10, 2026",
+        "href": "https://edhrec.com/articles/winning-the-theme-deck-throwdown-with-lathliss-dragon-queen/",
+        "site": {
+          "api": "https://edhrec.com/articles/wp-json/wp/v2/",
+          "auth": "Y29udGVudGFkbWluOkF1R3EgYkQxMCAzOEp6IFY2SGkgaTQycCBPdjBv",
+          "id": "edhrec",
+          "name": "EDHREC",
+          "parent_page_id": 70919,
+          "tags": true
+        },
+        "value": "Winning the Theme Deck Throwdown With Lathliss, Dragon Queen",
+        "author": {
+          "avatar": "https://secure.gravatar.com/avatar/d1827a6c237c9c4949c7473ed8fba9097e2e3de4fc25e995b77e4fd67e2eafc6?s=96&d=mm&r=g",
+          "id": 94,
+          "link": "https://edhrec.com/articles/author/jeremy-rowe/",
+          "name": "Jeremy Rowe"
+        },
+        "excerpt": "Jeremy recently finished his Typal Commander tournament, and Dragons were the champions. Let's look at the winning deck.",
+        "media": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/04/Lathliss-Dragon-Queen-1024x576.jpg"
+      },
+      {
+        "alt": "Article",
+        "date": "Apr 6, 2026",
+        "href": "https://edhrec.com/articles/the-top-20-commanders-with-two-card-combos/",
+        "site": {
+          "api": "https://edhrec.com/articles/wp-json/wp/v2/",
+          "auth": "Y29udGVudGFkbWluOkF1R3EgYkQxMCAzOEp6IFY2SGkgaTQycCBPdjBv",
+          "id": "edhrec",
+          "name": "EDHREC",
+          "parent_page_id": 70919,
+          "tags": true
+        },
+        "value": "The Top 20 Commanders With Two-Card Combos",
+        "author": {
+          "avatar": "https://secure.gravatar.com/avatar/863d9c60f600eb6ac9bc58a32a56d0e9ef50affe2a0435b5bb0321e71d8aaa09?s=96&d=mm&r=g",
+          "id": 138,
+          "link": "https://edhrec.com/articles/author/cooper-gottfried/",
+          "name": "Cooper Gottfried"
+        },
+        "excerpt": "Kicking off Combo Week at EDHREC is a list of the top 20 commanders that have two-card combos. Do you play any of these?",
+        "media": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/03/NivCuriosityComboWeekHeader-1-1024x576.png"
+      },
+      {
+        "alt": "Article",
+        "date": "Mar 31, 2026",
+        "href": "https://edhrec.com/articles/cocktail-hour-for-the-top-10-commanders-with-mtgdemonictutor/",
+        "site": {
+          "api": "https://edhrec.com/articles/wp-json/wp/v2/",
+          "auth": "Y29udGVudGFkbWluOkF1R3EgYkQxMCAzOEp6IFY2SGkgaTQycCBPdjBv",
+          "id": "edhrec",
+          "name": "EDHREC",
+          "parent_page_id": 70919,
+          "tags": true
+        },
+        "value": "Cocktail Hour for the Top 10 Commanders, With mtgdemonictutor",
+        "author": {
+          "avatar": "https://secure.gravatar.com/avatar/2381b4a38727fb326e8e6477ca58ded82b4964aff7562227dfe276d81dd75e02?s=96&d=mm&r=g",
+          "id": 106,
+          "link": "https://edhrec.com/articles/author/andy-zupke/",
+          "name": "Andy Zupke"
+        },
+        "excerpt": "Like to have cocktails while you play Commander? Then check out these cocktails created for the top 10 commanders on EDHREC.",
+        "media": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/03/cocktailheader-2-e1774822641640-1024x569.png"
+      },
+      {
+        "alt": "Article",
+        "date": "Feb 26, 2026",
+        "href": "https://edhrec.com/articles/yshtola-nights-blessed-is-now-the-5th-most-popular-commander/",
+        "site": {
+          "api": "https://edhrec.com/articles/wp-json/wp/v2/",
+          "auth": "Y29udGVudGFkbWluOkF1R3EgYkQxMCAzOEp6IFY2SGkgaTQycCBPdjBv",
+          "id": "edhrec",
+          "name": "EDHREC",
+          "parent_page_id": 70919,
+          "tags": true
+        },
+        "value": "Y'shtola, Night's Blessed Is Now the 5th Most Popular Commander",
+        "author": {
+          "avatar": "https://secure.gravatar.com/avatar/0f75b7db2ee509f9e074243ce00eef8572c68b571e3142e11cf35563e2d2876c?s=96&d=mm&r=g",
+          "id": 198,
+          "link": "https://edhrec.com/articles/author/joshua-nelson/",
+          "name": "Josh Nelson"
+        },
+        "excerpt": "Y'shtola has surpassed Kaalia to become the 5th most popular commander on EDHREC. But can and will she go even higher?",
+        "media": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/02/Featured-Image-Yshtola-Enters-Top-5-1024x576.jpg"
+      },
+      {
+        "alt": "Article",
+        "date": "Feb 20, 2026",
+        "href": "https://edhrec.com/articles/newer-cards-to-give-the-ur-dragon-decks-a-makeover/",
+        "site": {
+          "api": "https://edhrec.com/articles/wp-json/wp/v2/",
+          "auth": "Y29udGVudGFkbWluOkF1R3EgYkQxMCAzOEp6IFY2SGkgaTQycCBPdjBv",
+          "id": "edhrec",
+          "name": "EDHREC",
+          "parent_page_id": 70919,
+          "tags": true
+        },
+        "value": "Newer Cards to Give The Ur-Dragon Decks a Makeover",
+        "author": {
+          "avatar": "https://secure.gravatar.com/avatar/844dafe9a2583939627a2d1737a133f2f4f3a6b170d87d71a1b8fbc605b50f98?s=96&d=mm&r=g",
+          "id": 163,
+          "link": "https://edhrec.com/articles/author/owain-roberts/",
+          "name": "Owain Roberts"
+        },
+        "excerpt": "If you've got an old The Ur-Dragon Commander deck sitting around, now is a great time to update it with these new cards.",
+        "media": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/02/sld-11-the-ur-dragon.jpg"
+      }
+    ]
+  },
+  "description": "",
+  "container": {
+    "breadcrumb": [
+      {
+        "/commanders": "Commanders"
+      },
+      {
+        "/commanders/the-ur-dragon": "The Ur-Dragon"
+      }
+    ],
+    "description": "Popular decks and cards for The Ur-Dragon",
+    "json_dict": {
+      "cardlists": [
+        {
+          "cardviews": [
+            {
+              "id": "015afe31-af3c-4c9b-9997-d7c33b915a33",
+              "name": "Quandrix, the Proof",
+              "sanitized": "quandrix-the-proof",
+              "url": "/cards/quandrix-the-proof",
+              "synergy": 0.01,
+              "inclusion": 98,
+              "num_decks": 98,
+              "potential_decks": 3000,
+              "trend_zscore": 9.010978713623734
+            },
+            {
+              "id": "767ff9fa-4e7f-421a-b911-45186b520ae1",
+              "name": "Prismari, the Inspiration",
+              "sanitized": "prismari-the-inspiration",
+              "url": "/cards/prismari-the-inspiration",
+              "synergy": 0.01,
+              "inclusion": 91,
+              "num_decks": 91,
+              "potential_decks": 3000,
+              "trend_zscore": 8.043110985726713
+            },
+            {
+              "id": "ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0",
+              "name": "Witherbloom, the Balancer",
+              "sanitized": "witherbloom-the-balancer",
+              "url": "/cards/witherbloom-the-balancer",
+              "synergy": 0.01,
+              "inclusion": 90,
+              "num_decks": 90,
+              "potential_decks": 3000,
+              "trend_zscore": 8.68835613765806
+            },
+            {
+              "id": "1742c9cd-5ba0-4335-9999-acc7f9d4f73c",
+              "name": "Silverquill, the Disputant",
+              "sanitized": "silverquill-the-disputant",
+              "url": "/cards/silverquill-the-disputant",
+              "synergy": 0.01,
+              "inclusion": 77,
+              "num_decks": 77,
+              "potential_decks": 3000,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "f356522c-018d-43c7-988a-9ef9829ae75c",
+              "name": "Hidden Hideout",
+              "sanitized": "hidden-hideout",
+              "url": "/cards/hidden-hideout",
+              "synergy": -0.08,
+              "inclusion": 117,
+              "num_decks": 117,
+              "potential_decks": 7578,
+              "trend_zscore": 0.0
+            }
+          ],
+          "header": "New Cards",
+          "tag": "newcards"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "a934590b-5c70-4f07-af67-fbe817a99531",
+              "name": "Miirym, Sentinel Wyrm",
+              "sanitized": "miirym-sentinel-wyrm",
+              "url": "/cards/miirym-sentinel-wyrm",
+              "synergy": 0.7,
+              "inclusion": 36388,
+              "num_decks": 36388,
+              "potential_decks": 45856,
+              "trend_zscore": -0.0645971718532863
+            },
+            {
+              "id": "39ac7ad0-e570-4209-988c-7c0f9b9d2004",
+              "name": "Dragon Tempest",
+              "sanitized": "dragon-tempest",
+              "url": "/cards/dragon-tempest",
+              "synergy": 0.69,
+              "inclusion": 35402,
+              "num_decks": 35402,
+              "potential_decks": 45856,
+              "trend_zscore": -0.3372034951532114
+            },
+            {
+              "id": "11721b88-2654-482c-b9d4-80e54efdbf63",
+              "name": "Crux of Fate",
+              "sanitized": "crux-of-fate",
+              "url": "/cards/crux-of-fate",
+              "synergy": 0.64,
+              "inclusion": 32896,
+              "num_decks": 32896,
+              "potential_decks": 45856,
+              "trend_zscore": -0.0794399401706415
+            },
+            {
+              "id": "6dd0b9b0-55f4-4ce7-a916-6f23687f3fe4",
+              "name": "Tiamat",
+              "sanitized": "tiamat",
+              "url": "/cards/tiamat",
+              "synergy": 0.62,
+              "inclusion": 31292,
+              "num_decks": 31292,
+              "potential_decks": 45856,
+              "trend_zscore": -0.24939030293134626
+            },
+            {
+              "id": "c569fab1-6901-40ab-b958-001698819585",
+              "name": "Atarka, World Render",
+              "sanitized": "atarka-world-render",
+              "url": "/cards/atarka-world-render",
+              "synergy": 0.59,
+              "inclusion": 30394,
+              "num_decks": 30394,
+              "potential_decks": 45856,
+              "trend_zscore": -1.3327559417231651
+            },
+            {
+              "id": "0cb48015-627b-49cd-8dc3-d446e82b8172",
+              "name": "Lathliss, Dragon Queen",
+              "sanitized": "lathliss-dragon-queen",
+              "url": "/cards/lathliss-dragon-queen",
+              "synergy": 0.57,
+              "inclusion": 29482,
+              "num_decks": 29482,
+              "potential_decks": 45856,
+              "trend_zscore": -0.8786375212031889
+            },
+            {
+              "id": "4452d99e-23c2-408d-9eb8-ef31aefafa9d",
+              "name": "Dragonlord Dromoka",
+              "sanitized": "dragonlord-dromoka",
+              "url": "/cards/dragonlord-dromoka",
+              "synergy": 0.54,
+              "inclusion": 27811,
+              "num_decks": 27811,
+              "potential_decks": 45856,
+              "trend_zscore": -0.1712687255313984
+            },
+            {
+              "id": "904ff94a-4db4-44a6-8593-89c32905b3fc",
+              "name": "Terror of the Peaks",
+              "sanitized": "terror-of-the-peaks",
+              "url": "/cards/terror-of-the-peaks",
+              "synergy": 0.53,
+              "inclusion": 27497,
+              "num_decks": 27497,
+              "potential_decks": 45856,
+              "trend_zscore": 0.04871468669995503
+            },
+            {
+              "id": "7b0a2799-197e-4d61-ab23-67d974458a05",
+              "name": "Dragonspeaker Shaman",
+              "sanitized": "dragonspeaker-shaman",
+              "url": "/cards/dragonspeaker-shaman",
+              "synergy": 0.52,
+              "inclusion": 26772,
+              "num_decks": 26772,
+              "potential_decks": 45856,
+              "trend_zscore": -1.9981841011404105
+            },
+            {
+              "id": "77ceba8b-de19-4db8-b5a7-f5df49bf241f",
+              "name": "Old Gnawbone",
+              "sanitized": "old-gnawbone",
+              "url": "/cards/old-gnawbone",
+              "synergy": 0.5,
+              "inclusion": 26050,
+              "num_decks": 26050,
+              "potential_decks": 45856,
+              "trend_zscore": -0.31203275859955554
+            }
+          ],
+          "header": "High Synergy Cards",
+          "tag": "highsynergycards"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "95e0760a-d285-493b-88cd-7556d9b10007",
+              "name": "Farseek",
+              "sanitized": "farseek",
+              "url": "/cards/farseek",
+              "synergy": 0.18,
+              "inclusion": 27703,
+              "num_decks": 27703,
+              "potential_decks": 45856,
+              "trend_zscore": -0.5449391794404286
+            },
+            {
+              "id": "5cedb54a-a6f6-48aa-acdf-01c988c1c37d",
+              "name": "Temur Ascendancy",
+              "sanitized": "temur-ascendancy",
+              "url": "/cards/temur-ascendancy",
+              "synergy": 0.49,
+              "inclusion": 26821,
+              "num_decks": 26821,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6186166794450851
+            },
+            {
+              "id": "84238335-e08c-421c-b9b9-70a679ff2967",
+              "name": "Morophon, the Boundless",
+              "sanitized": "morophon-the-boundless",
+              "url": "/cards/morophon-the-boundless",
+              "synergy": 0.4,
+              "inclusion": 24750,
+              "num_decks": 24750,
+              "potential_decks": 45856,
+              "trend_zscore": -0.1835817691259008
+            },
+            {
+              "id": "d33eca2e-fef0-42fd-9970-46d5bdb4bd4b",
+              "name": "Hellkite Courser",
+              "sanitized": "hellkite-courser",
+              "url": "/cards/hellkite-courser",
+              "synergy": 0.49,
+              "inclusion": 24740,
+              "num_decks": 24740,
+              "potential_decks": 45856,
+              "trend_zscore": 0.36118433444171655
+            },
+            {
+              "id": "848c1951-90fa-4f01-9aed-76f1afcd9995",
+              "name": "Goldspan Dragon",
+              "sanitized": "goldspan-dragon",
+              "url": "/cards/goldspan-dragon",
+              "synergy": 0.48,
+              "inclusion": 24525,
+              "num_decks": 24525,
+              "potential_decks": 45856,
+              "trend_zscore": -0.9107671568347194
+            },
+            {
+              "id": "9a47573a-601e-4738-acef-16118289f939",
+              "name": "Rivaz of the Claw",
+              "sanitized": "rivaz-of-the-claw",
+              "url": "/cards/rivaz-of-the-claw",
+              "synergy": 0.47,
+              "inclusion": 24493,
+              "num_decks": 24493,
+              "potential_decks": 45856,
+              "trend_zscore": -0.11466192945171826
+            },
+            {
+              "id": "0d5674f9-22b2-45f9-902d-4fd245485c60",
+              "name": "Dracogenesis",
+              "sanitized": "dracogenesis",
+              "url": "/cards/dracogenesis",
+              "synergy": 0.47,
+              "inclusion": 17950,
+              "num_decks": 17950,
+              "potential_decks": 33668,
+              "trend_zscore": 0.573546495519985
+            },
+            {
+              "id": "be6fa0dc-74e7-4fad-9bdd-8e986612577a",
+              "name": "Dragonlord's Servant",
+              "sanitized": "dragonlords-servant",
+              "url": "/cards/dragonlords-servant",
+              "synergy": 0.47,
+              "inclusion": 24435,
+              "num_decks": 24435,
+              "potential_decks": 45856,
+              "trend_zscore": -2.160055102808218
+            },
+            {
+              "id": "df459109-d6ab-4b1d-9570-c7677ff4a014",
+              "name": "Utvara Hellkite",
+              "sanitized": "utvara-hellkite",
+              "url": "/cards/utvara-hellkite",
+              "synergy": 0.47,
+              "inclusion": 24020,
+              "num_decks": 24020,
+              "potential_decks": 45856,
+              "trend_zscore": -0.739377665723026
+            },
+            {
+              "id": "49d64e6b-563f-486c-ba04-4a254a9a971d",
+              "name": "Sarkhan, Soul Aflame",
+              "sanitized": "sarkhan-soul-aflame",
+              "url": "/cards/sarkhan-soul-aflame",
+              "synergy": 0.45,
+              "inclusion": 23243,
+              "num_decks": 23243,
+              "potential_decks": 45856,
+              "trend_zscore": -0.8381935541947202
+            }
+          ],
+          "header": "Top Cards",
+          "tag": "topcards"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "861b5889-0183-4bee-afeb-a4b2aa700a8e",
+              "name": "Smothering Tithe",
+              "sanitized": "smothering-tithe",
+              "url": "/cards/smothering-tithe",
+              "synergy": 0.14,
+              "inclusion": 14792,
+              "num_decks": 14792,
+              "potential_decks": 45856,
+              "trend_zscore": -0.5655050087929256
+            },
+            {
+              "id": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
+              "name": "Cyclonic Rift",
+              "sanitized": "cyclonic-rift",
+              "url": "/cards/cyclonic-rift",
+              "synergy": 0.14,
+              "inclusion": 13605,
+              "num_decks": 13605,
+              "potential_decks": 45856,
+              "trend_zscore": -0.29923904195896983
+            },
+            {
+              "id": "483fa1cb-1e35-44f2-a143-98c0f107f5ca",
+              "name": "Teferi's Protection",
+              "sanitized": "teferis-protection",
+              "url": "/cards/teferis-protection",
+              "synergy": 0.15,
+              "inclusion": 13391,
+              "num_decks": 13391,
+              "potential_decks": 45856,
+              "trend_zscore": 0.3100069987733461
+            },
+            {
+              "id": "d6914dba-0d27-4055-ac34-b3ebf5802221",
+              "name": "Rhystic Study",
+              "sanitized": "rhystic-study",
+              "url": "/cards/rhystic-study",
+              "synergy": 0.06,
+              "inclusion": 11966,
+              "num_decks": 11966,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6449648447413139
+            },
+            {
+              "id": "a24b4cb6-cebb-428b-8654-74347a6a8d63",
+              "name": "Demonic Tutor",
+              "sanitized": "demonic-tutor",
+              "url": "/cards/demonic-tutor",
+              "synergy": 0.07,
+              "inclusion": 11174,
+              "num_decks": 11174,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6429875895435913
+            },
+            {
+              "id": "34a0203f-9cce-43a4-9cb7-8ce6647895cd",
+              "name": "Vampiric Tutor",
+              "sanitized": "vampiric-tutor",
+              "url": "/cards/vampiric-tutor",
+              "synergy": 0.02,
+              "inclusion": 6762,
+              "num_decks": 6762,
+              "potential_decks": 45856,
+              "trend_zscore": -0.7019317731291486
+            },
+            {
+              "id": "f39aa2e9-e294-4ce6-bf5e-e1f579101a7a",
+              "name": "Worldly Tutor",
+              "sanitized": "worldly-tutor",
+              "url": "/cards/worldly-tutor",
+              "synergy": 0.05,
+              "inclusion": 6531,
+              "num_decks": 6531,
+              "potential_decks": 45856,
+              "trend_zscore": -0.18380767126926467
+            },
+            {
+              "id": "bd3d4b4b-cf31-4f89-8140-9650edb03c7b",
+              "name": "Ancient Tomb",
+              "sanitized": "ancient-tomb",
+              "url": "/cards/ancient-tomb",
+              "synergy": 0.02,
+              "inclusion": 5344,
+              "num_decks": 5344,
+              "potential_decks": 45856,
+              "trend_zscore": -0.36315336176376967
+            },
+            {
+              "id": "d5806e68-1054-458e-866d-1f2470f682b2",
+              "name": "The One Ring",
+              "sanitized": "the-one-ring",
+              "url": "/cards/the-one-ring",
+              "synergy": 0.03,
+              "inclusion": 5150,
+              "num_decks": 5150,
+              "potential_decks": 45856,
+              "trend_zscore": -0.36189654269705274
+            },
+            {
+              "id": "1c9675fb-1a89-420f-aea8-50e0642f549c",
+              "name": "Enlightened Tutor",
+              "sanitized": "enlightened-tutor",
+              "url": "/cards/enlightened-tutor",
+              "synergy": -0.03,
+              "inclusion": 4598,
+              "num_decks": 4598,
+              "potential_decks": 45856,
+              "trend_zscore": -0.1842495960960941
+            }
+          ],
+          "header": "Game Changers",
+          "tag": "gamechangers"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "e6bd7225-b39f-4b3b-8c36-dbc2c09f6e50",
+              "name": "Scourge of Valkas",
+              "sanitized": "scourge-of-valkas",
+              "url": "/cards/scourge-of-valkas",
+              "synergy": 0.45,
+              "inclusion": 23101,
+              "num_decks": 23101,
+              "potential_decks": 45856,
+              "trend_zscore": -0.620479020655643
+            },
+            {
+              "id": "3836dddd-a7e4-499f-ad49-ce298aa65720",
+              "name": "Ancient Copper Dragon",
+              "sanitized": "ancient-copper-dragon",
+              "url": "/cards/ancient-copper-dragon",
+              "synergy": 0.44,
+              "inclusion": 22872,
+              "num_decks": 22872,
+              "potential_decks": 45856,
+              "trend_zscore": -0.7132649683576673
+            },
+            {
+              "id": "f54ecbf1-83df-4486-bd6a-7d1f173b6863",
+              "name": "Ureni of the Unwritten",
+              "sanitized": "ureni-of-the-unwritten",
+              "url": "/cards/ureni-of-the-unwritten",
+              "synergy": 0.41,
+              "inclusion": 15425,
+              "num_decks": 15425,
+              "potential_decks": 33579,
+              "trend_zscore": 0.834703109021506
+            },
+            {
+              "id": "ced18935-4ce9-466e-a88d-2b14ff8f989f",
+              "name": "Ancient Silver Dragon",
+              "sanitized": "ancient-silver-dragon",
+              "url": "/cards/ancient-silver-dragon",
+              "synergy": 0.38,
+              "inclusion": 19895,
+              "num_decks": 19895,
+              "potential_decks": 45856,
+              "trend_zscore": -1.0205059941202308
+            },
+            {
+              "id": "ac148784-b7b6-4aae-bffb-a4cf09f56971",
+              "name": "Rith, Liberated Primeval",
+              "sanitized": "rith-liberated-primeval",
+              "url": "/cards/rith-liberated-primeval",
+              "synergy": 0.39,
+              "inclusion": 19843,
+              "num_decks": 19843,
+              "potential_decks": 45856,
+              "trend_zscore": -1.3558431958099142
+            },
+            {
+              "id": "7f5cf828-17b2-4105-9a9a-ee0ab720c2ee",
+              "name": "Klauth, Unrivaled Ancient",
+              "sanitized": "klauth-unrivaled-ancient",
+              "url": "/cards/klauth-unrivaled-ancient",
+              "synergy": 0.35,
+              "inclusion": 18225,
+              "num_decks": 18225,
+              "potential_decks": 45856,
+              "trend_zscore": 1.3732065023144466
+            },
+            {
+              "id": "e4510ee2-8a2e-4fe5-94af-df420a6a35a0",
+              "name": "Balefire Dragon",
+              "sanitized": "balefire-dragon",
+              "url": "/cards/balefire-dragon",
+              "synergy": 0.34,
+              "inclusion": 17228,
+              "num_decks": 17228,
+              "potential_decks": 45856,
+              "trend_zscore": -0.06444906827077548
+            },
+            {
+              "id": "421395b1-2694-42fd-bb90-0007e78adefc",
+              "name": "Ancient Gold Dragon",
+              "sanitized": "ancient-gold-dragon",
+              "url": "/cards/ancient-gold-dragon",
+              "synergy": 0.33,
+              "inclusion": 16921,
+              "num_decks": 16921,
+              "potential_decks": 45856,
+              "trend_zscore": -0.4704144859248218
+            },
+            {
+              "id": "3d69a3e0-6a2e-475a-964e-0affed1c017d",
+              "name": "Birds of Paradise",
+              "sanitized": "birds-of-paradise",
+              "url": "/cards/birds-of-paradise",
+              "synergy": 0.12,
+              "inclusion": 16876,
+              "num_decks": 16876,
+              "potential_decks": 45856,
+              "trend_zscore": 0.495545002117114
+            },
+            {
+              "id": "1eb34f51-0bd2-43c3-af95-2ce8dabcc7bb",
+              "name": "Twinflame Tyrant",
+              "sanitized": "twinflame-tyrant",
+              "url": "/cards/twinflame-tyrant",
+              "synergy": 0.32,
+              "inclusion": 14456,
+              "num_decks": 14456,
+              "potential_decks": 39692,
+              "trend_zscore": 0.24015534501398547
+            },
+            {
+              "id": "ca5afa5e-6e8d-4390-8de5-217413807d89",
+              "name": "Silumgar, the Drifting Death",
+              "sanitized": "silumgar-the-drifting-death",
+              "url": "/cards/silumgar-the-drifting-death",
+              "synergy": 0.31,
+              "inclusion": 16193,
+              "num_decks": 16193,
+              "potential_decks": 45856,
+              "trend_zscore": -1.1997808409497883
+            },
+            {
+              "id": "27ce43cb-44f4-4d94-8700-d9f3cc043989",
+              "name": "Bladewing the Risen",
+              "sanitized": "bladewing-the-risen",
+              "url": "/cards/bladewing-the-risen",
+              "synergy": 0.31,
+              "inclusion": 16186,
+              "num_decks": 16186,
+              "potential_decks": 45856,
+              "trend_zscore": -1.1484736725274163
+            },
+            {
+              "id": "50027d69-8bb0-444c-8e9b-4c9afd91cbda",
+              "name": "Savage Ventmaw",
+              "sanitized": "savage-ventmaw",
+              "url": "/cards/savage-ventmaw",
+              "synergy": 0.31,
+              "inclusion": 16127,
+              "num_decks": 16127,
+              "potential_decks": 45856,
+              "trend_zscore": -0.42064393713169673
+            },
+            {
+              "id": "8f95f753-bbaa-4282-9cd9-f1737136fc9e",
+              "name": "Ramos, Dragon Engine",
+              "sanitized": "ramos-dragon-engine",
+              "url": "/cards/ramos-dragon-engine",
+              "synergy": 0.28,
+              "inclusion": 15465,
+              "num_decks": 15465,
+              "potential_decks": 45856,
+              "trend_zscore": -0.9420981499140858
+            },
+            {
+              "id": "565b2a40-57b1-451f-8c2a-e02222502288",
+              "name": "Scion of the Ur-Dragon",
+              "sanitized": "scion-of-the-ur-dragon",
+              "url": "/cards/scion-of-the-ur-dragon",
+              "synergy": 0.3,
+              "inclusion": 15156,
+              "num_decks": 15156,
+              "potential_decks": 45856,
+              "trend_zscore": -1.4383849646954887
+            },
+            {
+              "id": "3e7da55c-7f05-46b2-aa3c-17f8d5df46bb",
+              "name": "Scion of Draco",
+              "sanitized": "scion-of-draco",
+              "url": "/cards/scion-of-draco",
+              "synergy": 0.28,
+              "inclusion": 14893,
+              "num_decks": 14893,
+              "potential_decks": 45856,
+              "trend_zscore": -0.23406061943916046
+            },
+            {
+              "id": "c91c3606-d037-4b97-a7b6-ab1ed09bc976",
+              "name": "Scalelord Reckoner",
+              "sanitized": "scalelord-reckoner",
+              "url": "/cards/scalelord-reckoner",
+              "synergy": 0.29,
+              "inclusion": 14719,
+              "num_decks": 14719,
+              "potential_decks": 45856,
+              "trend_zscore": -1.248819299624899
+            },
+            {
+              "id": "8d5cf3a1-2228-4143-b07d-de082380b5e7",
+              "name": "Two-Headed Hellkite",
+              "sanitized": "two-headed-hellkite",
+              "url": "/cards/two-headed-hellkite",
+              "synergy": 0.27,
+              "inclusion": 14686,
+              "num_decks": 14686,
+              "potential_decks": 45856,
+              "trend_zscore": -0.7601173332740092
+            },
+            {
+              "id": "32fd8b7c-baf3-4d3d-be6f-044a917b11a0",
+              "name": "Roaming Throne",
+              "sanitized": "roaming-throne",
+              "url": "/cards/roaming-throne",
+              "synergy": 0.21,
+              "inclusion": 14270,
+              "num_decks": 14270,
+              "potential_decks": 45856,
+              "trend_zscore": -0.296006565678633
+            },
+            {
+              "id": "6430c61b-407d-471d-9012-07f1ddef28aa",
+              "name": "Ancient Brass Dragon",
+              "sanitized": "ancient-brass-dragon",
+              "url": "/cards/ancient-brass-dragon",
+              "synergy": 0.26,
+              "inclusion": 13605,
+              "num_decks": 13605,
+              "potential_decks": 45856,
+              "trend_zscore": -1.2858387965792368
+            },
+            {
+              "id": "9f5bb319-29b2-4a7c-82e9-f8b5e47909a1",
+              "name": "Ganax, Astral Hunter",
+              "sanitized": "ganax-astral-hunter",
+              "url": "/cards/ganax-astral-hunter",
+              "synergy": 0.25,
+              "inclusion": 12778,
+              "num_decks": 12778,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6396511835264891
+            },
+            {
+              "id": "ba86688d-18f0-4b5c-a797-42bf125a6c9f",
+              "name": "Bloom Tender",
+              "sanitized": "bloom-tender",
+              "url": "/cards/bloom-tender",
+              "synergy": 0.09,
+              "inclusion": 12569,
+              "num_decks": 12569,
+              "potential_decks": 45856,
+              "trend_zscore": 1.8705939523344064
+            },
+            {
+              "id": "2255d1e4-f387-4187-8c10-7d0009f6ec79",
+              "name": "Thrakkus the Butcher",
+              "sanitized": "thrakkus-the-butcher",
+              "url": "/cards/thrakkus-the-butcher",
+              "synergy": 0.23,
+              "inclusion": 11985,
+              "num_decks": 11985,
+              "potential_decks": 45856,
+              "trend_zscore": -1.2459668038975351
+            },
+            {
+              "id": "fe2d08ac-6c24-4158-87a1-c59d1cd447a8",
+              "name": "Korlessa, Scale Singer",
+              "sanitized": "korlessa-scale-singer",
+              "url": "/cards/korlessa-scale-singer",
+              "synergy": 0.22,
+              "inclusion": 11723,
+              "num_decks": 11723,
+              "potential_decks": 45856,
+              "trend_zscore": -1.8803494543826307
+            },
+            {
+              "id": "a7cb4100-1696-4393-8f1f-634018e0b78f",
+              "name": "Hellkite Tyrant",
+              "sanitized": "hellkite-tyrant",
+              "url": "/cards/hellkite-tyrant",
+              "synergy": 0.22,
+              "inclusion": 11492,
+              "num_decks": 11492,
+              "potential_decks": 45856,
+              "trend_zscore": -1.0928662302829768
+            },
+            {
+              "id": "6836c646-83ff-4bf8-96dd-4cbdd6c7e861",
+              "name": "Hellkite Charger",
+              "sanitized": "hellkite-charger",
+              "url": "/cards/hellkite-charger",
+              "synergy": 0.2,
+              "inclusion": 10163,
+              "num_decks": 10163,
+              "potential_decks": 45856,
+              "trend_zscore": -0.7167570741557165
+            },
+            {
+              "id": "acd207de-eec3-4d82-b8b9-b1e60a7bad12",
+              "name": "Wrathful Red Dragon",
+              "sanitized": "wrathful-red-dragon",
+              "url": "/cards/wrathful-red-dragon",
+              "synergy": 0.19,
+              "inclusion": 9815,
+              "num_decks": 9815,
+              "potential_decks": 45856,
+              "trend_zscore": -0.33254696798005756
+            },
+            {
+              "id": "cd44f295-c4c8-4f47-9d51-d5ba578f7f8d",
+              "name": "Scourge of the Throne",
+              "sanitized": "scourge-of-the-throne",
+              "url": "/cards/scourge-of-the-throne",
+              "synergy": 0.18,
+              "inclusion": 9255,
+              "num_decks": 9255,
+              "potential_decks": 45856,
+              "trend_zscore": -0.1699840968584442
+            },
+            {
+              "id": "b475b071-5545-483e-a397-89451f258602",
+              "name": "Betor, Kin to All",
+              "sanitized": "betor-kin-to-all",
+              "url": "/cards/betor-kin-to-all",
+              "synergy": 0.17,
+              "inclusion": 6495,
+              "num_decks": 6495,
+              "potential_decks": 33579,
+              "trend_zscore": -0.7046678804478613
+            },
+            {
+              "id": "eacbcd82-36e6-424c-bd4e-ec3a584836c5",
+              "name": "Zurgo and Ojutai",
+              "sanitized": "zurgo-and-ojutai",
+              "url": "/cards/zurgo-and-ojutai",
+              "synergy": 0.17,
+              "inclusion": 8710,
+              "num_decks": 8710,
+              "potential_decks": 45856,
+              "trend_zscore": -0.38815685466658234
+            },
+            {
+              "id": "0d4b46a3-847a-44a7-9f68-2cb4657cad61",
+              "name": "Scavenger Regent",
+              "sanitized": "scavenger-regent",
+              "url": "/cards/scavenger-regent",
+              "synergy": 0.17,
+              "inclusion": 6241,
+              "num_decks": 6241,
+              "potential_decks": 32997,
+              "trend_zscore": 0.3233909549186941
+            },
+            {
+              "id": "84ae5a76-b8b9-431d-8060-a6a96f5d1e0b",
+              "name": "Scaled Nurturer",
+              "sanitized": "scaled-nurturer",
+              "url": "/cards/scaled-nurturer",
+              "synergy": 0.16,
+              "inclusion": 8055,
+              "num_decks": 8055,
+              "potential_decks": 45856,
+              "trend_zscore": 0.4100466101407206
+            },
+            {
+              "id": "8caa7115-1b26-4615-842f-671b24dc96d8",
+              "name": "Teneb, the Harvester",
+              "sanitized": "teneb-the-harvester",
+              "url": "/cards/teneb-the-harvester",
+              "synergy": 0.15,
+              "inclusion": 7756,
+              "num_decks": 7756,
+              "potential_decks": 45856,
+              "trend_zscore": -1.435172707783042
+            },
+            {
+              "id": "7eb90a6b-da46-44ab-88b8-31aaffdee75b",
+              "name": "Ojutai, Soul of Winter",
+              "sanitized": "ojutai-soul-of-winter",
+              "url": "/cards/ojutai-soul-of-winter",
+              "synergy": 0.15,
+              "inclusion": 7706,
+              "num_decks": 7706,
+              "potential_decks": 45856,
+              "trend_zscore": -1.0816676343288927
+            },
+            {
+              "id": "781af4dd-9e3c-48af-80e9-b52c427d2120",
+              "name": "Ancient Bronze Dragon",
+              "sanitized": "ancient-bronze-dragon",
+              "url": "/cards/ancient-bronze-dragon",
+              "synergy": 0.14,
+              "inclusion": 7587,
+              "num_decks": 7587,
+              "potential_decks": 45856,
+              "trend_zscore": 0.3134237914981388
+            },
+            {
+              "id": "85b6ec91-0ecc-431c-bf85-220c615e0a80",
+              "name": "Kolaghan, the Storm's Fury",
+              "sanitized": "kolaghan-the-storms-fury",
+              "url": "/cards/kolaghan-the-storms-fury",
+              "synergy": 0.14,
+              "inclusion": 7448,
+              "num_decks": 7448,
+              "potential_decks": 45856,
+              "trend_zscore": -0.7727272418516301
+            },
+            {
+              "id": "2bfb85e8-278b-48a4-970e-e65bad1c4c47",
+              "name": "Karrthus, Tyrant of Jund",
+              "sanitized": "karrthus-tyrant-of-jund",
+              "url": "/cards/karrthus-tyrant-of-jund",
+              "synergy": 0.14,
+              "inclusion": 7384,
+              "num_decks": 7384,
+              "potential_decks": 45856,
+              "trend_zscore": -1.2016117008987661
+            },
+            {
+              "id": "1cbf8933-32a1-4892-9bdc-89464ed9ce1b",
+              "name": "Dragonlord Kolaghan",
+              "sanitized": "dragonlord-kolaghan",
+              "url": "/cards/dragonlord-kolaghan",
+              "synergy": 0.14,
+              "inclusion": 7341,
+              "num_decks": 7341,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0571263637900016
+            },
+            {
+              "id": "9ee837b8-c280-4a5b-acdf-71247ab096f5",
+              "name": "Dragonlord Silumgar",
+              "sanitized": "dragonlord-silumgar",
+              "url": "/cards/dragonlord-silumgar",
+              "synergy": 0.13,
+              "inclusion": 7032,
+              "num_decks": 7032,
+              "potential_decks": 45856,
+              "trend_zscore": -0.3526191003926307
+            },
+            {
+              "id": "b8db6ab8-cd12-431a-bf18-28464cf03509",
+              "name": "Dromoka, the Eternal",
+              "sanitized": "dromoka-the-eternal",
+              "url": "/cards/dromoka-the-eternal",
+              "synergy": 0.14,
+              "inclusion": 6995,
+              "num_decks": 6995,
+              "potential_decks": 45856,
+              "trend_zscore": -0.8606809510680521
+            },
+            {
+              "id": "548cbc66-d915-4b94-86da-4c909a1ce645",
+              "name": "Steel Hellkite",
+              "sanitized": "steel-hellkite",
+              "url": "/cards/steel-hellkite",
+              "synergy": 0.13,
+              "inclusion": 6982,
+              "num_decks": 6982,
+              "potential_decks": 45856,
+              "trend_zscore": -0.4482504649326371
+            },
+            {
+              "id": "bfedfd30-8075-429e-a0fa-4919920c8632",
+              "name": "Earthquake Dragon",
+              "sanitized": "earthquake-dragon",
+              "url": "/cards/earthquake-dragon",
+              "synergy": 0.13,
+              "inclusion": 6850,
+              "num_decks": 6850,
+              "potential_decks": 45856,
+              "trend_zscore": -1.1549866966680074
+            },
+            {
+              "id": "fe604232-19da-4331-a6f2-ddb004f1dd90",
+              "name": "Lozhan, Dragons' Legacy",
+              "sanitized": "lozhan-dragons-legacy",
+              "url": "/cards/lozhan-dragons-legacy",
+              "synergy": 0.13,
+              "inclusion": 6837,
+              "num_decks": 6837,
+              "potential_decks": 45856,
+              "trend_zscore": -0.9543920168231012
+            },
+            {
+              "id": "a9f39d28-08eb-4eff-ae55-abd377877a27",
+              "name": "Dragonlord Ojutai",
+              "sanitized": "dragonlord-ojutai",
+              "url": "/cards/dragonlord-ojutai",
+              "synergy": 0.13,
+              "inclusion": 6813,
+              "num_decks": 6813,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6493352382987315
+            },
+            {
+              "id": "6fc0a74b-0b8a-4c70-87f2-f9f2625d5ff2",
+              "name": "Broodcaller Scourge",
+              "sanitized": "broodcaller-scourge",
+              "url": "/cards/broodcaller-scourge",
+              "synergy": 0.13,
+              "inclusion": 4824,
+              "num_decks": 4824,
+              "potential_decks": 32873,
+              "trend_zscore": -0.31018300453085623
+            },
+            {
+              "id": "315cbbf7-a2ad-4565-9877-1e903d7fd797",
+              "name": "Decadent Dragon",
+              "sanitized": "decadent-dragon",
+              "url": "/cards/decadent-dragon",
+              "synergy": 0.13,
+              "inclusion": 6539,
+              "num_decks": 6539,
+              "potential_decks": 45856,
+              "trend_zscore": 0.1970614207684204
+            },
+            {
+              "id": "7b215968-93a6-4278-ac61-4e3e8c3c3943",
+              "name": "Nicol Bolas, the Ravager",
+              "sanitized": "nicol-bolas-the-ravager",
+              "url": "/cards/nicol-bolas-the-ravager",
+              "cards": [
+                {
+                  "name": "Nicol Bolas, the Ravager",
+                  "url": "nicol-bolas-the-ravager"
+                },
+                {
+                  "name": "Nicol Bolas, the Arisen",
+                  "url": "nicol-bolas-the-ravager"
+                }
+              ],
+              "synergy": 0.12,
+              "inclusion": 6353,
+              "num_decks": 6353,
+              "potential_decks": 45856,
+              "trend_zscore": -0.542079270877011
+            },
+            {
+              "id": "a485edea-07cd-48dd-97e7-daeba85553d6",
+              "name": "Dragonmaster Outcast",
+              "sanitized": "dragonmaster-outcast",
+              "url": "/cards/dragonmaster-outcast",
+              "synergy": 0.12,
+              "inclusion": 6255,
+              "num_decks": 6255,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6376171868810989
+            },
+            {
+              "id": "9e9b40f5-3dd0-4607-a78d-b004d57fa4ea",
+              "name": "Drakuseth, Maw of Flames",
+              "sanitized": "drakuseth-maw-of-flames",
+              "url": "/cards/drakuseth-maw-of-flames",
+              "synergy": 0.12,
+              "inclusion": 6251,
+              "num_decks": 6251,
+              "potential_decks": 45856,
+              "trend_zscore": -0.003291260816830633
+            },
+            {
+              "id": "c67e509e-a219-4f7f-b7eb-8c446cc0620a",
+              "name": "Cavern-Hoard Dragon",
+              "sanitized": "cavern-hoard-dragon",
+              "url": "/cards/cavern-hoard-dragon",
+              "synergy": 0.12,
+              "inclusion": 6049,
+              "num_decks": 6049,
+              "potential_decks": 45856,
+              "trend_zscore": -0.32200949809597174
+            }
+          ],
+          "header": "Creatures",
+          "tag": "creatures"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "68ec2aed-7662-48ae-ab25-04f74ece1e41",
+              "name": "Swords to Plowshares",
+              "sanitized": "swords-to-plowshares",
+              "url": "/cards/swords-to-plowshares",
+              "synergy": 0.04,
+              "inclusion": 19354,
+              "num_decks": 19354,
+              "potential_decks": 45856,
+              "trend_zscore": -0.25395837947393357
+            },
+            {
+              "id": "e32c67d1-187f-40df-b3b3-6036f5c92834",
+              "name": "Heroic Intervention",
+              "sanitized": "heroic-intervention",
+              "url": "/cards/heroic-intervention",
+              "synergy": 0.16,
+              "inclusion": 17426,
+              "num_decks": 17426,
+              "potential_decks": 45856,
+              "trend_zscore": -0.14829329493062707
+            },
+            {
+              "id": "90b690f4-9647-4e67-b7cb-b2692ea149b1",
+              "name": "Path to Exile",
+              "sanitized": "path-to-exile",
+              "url": "/cards/path-to-exile",
+              "synergy": -0.03,
+              "inclusion": 11866,
+              "num_decks": 11866,
+              "potential_decks": 45856,
+              "trend_zscore": -0.15758705589750407
+            },
+            {
+              "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8",
+              "name": "Counterspell",
+              "sanitized": "counterspell",
+              "url": "/cards/counterspell",
+              "synergy": 0.02,
+              "inclusion": 11168,
+              "num_decks": 11168,
+              "potential_decks": 45856,
+              "trend_zscore": 0.010757656405777867
+            },
+            {
+              "id": "f9a0ff4d-060e-41dc-8b79-1fa42838adf2",
+              "name": "Sarkhan's Triumph",
+              "sanitized": "sarkhans-triumph",
+              "url": "/cards/sarkhans-triumph",
+              "synergy": 0.19,
+              "inclusion": 9845,
+              "num_decks": 9845,
+              "potential_decks": 45856,
+              "trend_zscore": 0.23311780873994498
+            },
+            {
+              "id": "3c429c40-2389-41e5-8681-4bb274e25eba",
+              "name": "Mana Drain",
+              "sanitized": "mana-drain",
+              "url": "/cards/mana-drain",
+              "synergy": 0.11,
+              "inclusion": 9059,
+              "num_decks": 9059,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6192021672020281
+            },
+            {
+              "id": "aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03",
+              "name": "Assassin's Trophy",
+              "sanitized": "assassins-trophy",
+              "url": "/cards/assassins-trophy",
+              "synergy": 0.04,
+              "inclusion": 8091,
+              "num_decks": 8091,
+              "potential_decks": 45856,
+              "trend_zscore": -0.3557828242698693
+            },
+            {
+              "id": "6f8626c4-306f-4e9d-8840-2bb73fe87e87",
+              "name": "Stubborn Denial",
+              "sanitized": "stubborn-denial",
+              "url": "/cards/stubborn-denial",
+              "synergy": 0.12,
+              "inclusion": 6040,
+              "num_decks": 6040,
+              "potential_decks": 45856,
+              "trend_zscore": -0.17874861463940986
+            },
+            {
+              "id": "407183c6-c962-4f8c-867e-abc309b6c573",
+              "name": "Anguished Unmaking",
+              "sanitized": "anguished-unmaking",
+              "url": "/cards/anguished-unmaking",
+              "synergy": 0.05,
+              "inclusion": 5560,
+              "num_decks": 5560,
+              "potential_decks": 45856,
+              "trend_zscore": -0.3258904818292194
+            },
+            {
+              "id": "2a000bb0-1dc4-4fda-b26d-d89cc8daf930",
+              "name": "Beast Within",
+              "sanitized": "beast-within",
+              "url": "/cards/beast-within",
+              "synergy": 0.0,
+              "inclusion": 5509,
+              "num_decks": 5509,
+              "potential_decks": 45856,
+              "trend_zscore": 0.3473502812505978
+            },
+            {
+              "id": "83d0b761-d694-4232-9f40-5bd8c82a05f1",
+              "name": "Swan Song",
+              "sanitized": "swan-song",
+              "url": "/cards/swan-song",
+              "synergy": 0.01,
+              "inclusion": 5448,
+              "num_decks": 5448,
+              "potential_decks": 45856,
+              "trend_zscore": 0.29909075574858757
+            },
+            {
+              "id": "e7fbb489-e2b5-4278-8162-86802cf124d8",
+              "name": "Smuggler's Surprise",
+              "sanitized": "smugglers-surprise",
+              "url": "/cards/smugglers-surprise",
+              "synergy": 0.09,
+              "inclusion": 4885,
+              "num_decks": 4885,
+              "potential_decks": 45856,
+              "trend_zscore": 0.08022409262066843
+            },
+            {
+              "id": "a829747f-cf9b-4d81-ba66-9f0630ed4565",
+              "name": "An Offer You Can't Refuse",
+              "sanitized": "an-offer-you-cant-refuse",
+              "url": "/cards/an-offer-you-cant-refuse",
+              "synergy": -0.01,
+              "inclusion": 4307,
+              "num_decks": 4307,
+              "potential_decks": 45856,
+              "trend_zscore": -0.24794929123948733
+            },
+            {
+              "id": "2fa1dac5-51ba-403e-b48b-d2c0d23a8146",
+              "name": "Return of the Wildspeaker",
+              "sanitized": "return-of-the-wildspeaker",
+              "url": "/cards/return-of-the-wildspeaker",
+              "synergy": 0.03,
+              "inclusion": 3828,
+              "num_decks": 3828,
+              "potential_decks": 45856,
+              "trend_zscore": 0.2053236945791936
+            },
+            {
+              "id": "65ae241c-8955-4c97-8be6-7356fbee2195",
+              "name": "Chaos Warp",
+              "sanitized": "chaos-warp",
+              "url": "/cards/chaos-warp",
+              "synergy": 0.03,
+              "inclusion": 3792,
+              "num_decks": 3792,
+              "potential_decks": 45856,
+              "trend_zscore": 0.013008191736724262
+            },
+            {
+              "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc",
+              "name": "Boros Charm",
+              "sanitized": "boros-charm",
+              "url": "/cards/boros-charm",
+              "synergy": 0.03,
+              "inclusion": 3582,
+              "num_decks": 3582,
+              "potential_decks": 45856,
+              "trend_zscore": 0.06800536742403887
+            },
+            {
+              "id": "b4b36435-55b3-4615-8812-af41d4fc64d9",
+              "name": "Deflecting Swat",
+              "sanitized": "deflecting-swat",
+              "url": "/cards/deflecting-swat",
+              "synergy": -0.03,
+              "inclusion": 3425,
+              "num_decks": 3425,
+              "potential_decks": 45856,
+              "trend_zscore": 0.2997409950482072
+            },
+            {
+              "id": "52d58fe4-6070-4022-9cd7-c35a11b44525",
+              "name": "Negate",
+              "sanitized": "negate",
+              "url": "/cards/negate",
+              "synergy": -0.02,
+              "inclusion": 3212,
+              "num_decks": 3212,
+              "potential_decks": 45856,
+              "trend_zscore": -0.19257631302121117
+            },
+            {
+              "id": "1e10e2b4-9639-41ae-8b8e-253224d3d513",
+              "name": "Growth Spiral",
+              "sanitized": "growth-spiral",
+              "url": "/cards/growth-spiral",
+              "synergy": -0.02,
+              "inclusion": 3077,
+              "num_decks": 3077,
+              "potential_decks": 45856,
+              "trend_zscore": -0.41450243632050887
+            },
+            {
+              "id": "ea751fe2-b64a-4265-8885-a9016b29b5b3",
+              "name": "Eladamri's Call",
+              "sanitized": "eladamris-call",
+              "url": "/cards/eladamris-call",
+              "synergy": 0.01,
+              "inclusion": 3021,
+              "num_decks": 3021,
+              "potential_decks": 45856,
+              "trend_zscore": 0.11596683012775717
+            },
+            {
+              "id": "f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc",
+              "name": "Fierce Guardianship",
+              "sanitized": "fierce-guardianship",
+              "url": "/cards/fierce-guardianship",
+              "synergy": -0.06,
+              "inclusion": 3012,
+              "num_decks": 3012,
+              "potential_decks": 45856,
+              "trend_zscore": -0.13858890438974872
+            },
+            {
+              "id": "5fb4fa09-2864-4973-aa49-088043f6a6d1",
+              "name": "Spit Flame",
+              "sanitized": "spit-flame",
+              "url": "/cards/spit-flame",
+              "synergy": 0.05,
+              "inclusion": 2702,
+              "num_decks": 2702,
+              "potential_decks": 45856,
+              "trend_zscore": -0.03233973692942871
+            },
+            {
+              "id": "9666987a-5267-46d3-9b00-31baa92a9cbc",
+              "name": "Dragon's Fire",
+              "sanitized": "dragons-fire",
+              "url": "/cards/dragons-fire",
+              "synergy": 0.05,
+              "inclusion": 2608,
+              "num_decks": 2608,
+              "potential_decks": 45856,
+              "trend_zscore": -0.1858627872400809
+            },
+            {
+              "id": "761e1f77-5231-4008-829f-99650b429fb3",
+              "name": "Klauth's Will",
+              "sanitized": "klauths-will",
+              "url": "/cards/klauths-will",
+              "synergy": 0.05,
+              "inclusion": 2519,
+              "num_decks": 2519,
+              "potential_decks": 45856,
+              "trend_zscore": -0.3629411702515835
+            },
+            {
+              "id": "8f2fb3c6-af75-47a3-9f97-521872c32890",
+              "name": "Crib Swap",
+              "sanitized": "crib-swap",
+              "url": "/cards/crib-swap",
+              "synergy": 0.01,
+              "inclusion": 2403,
+              "num_decks": 2403,
+              "potential_decks": 45856,
+              "trend_zscore": 1.4847819986561723
+            }
+          ],
+          "header": "Instants",
+          "tag": "instants"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "7caedde3-8a02-4384-b8f5-5529b0ed27a5",
+              "name": "Nature's Lore",
+              "sanitized": "natures-lore",
+              "url": "/cards/natures-lore",
+              "synergy": 0.16,
+              "inclusion": 19271,
+              "num_decks": 19271,
+              "potential_decks": 45856,
+              "trend_zscore": -0.19076978549982593
+            },
+            {
+              "id": "f1cc00f9-ae7b-4f7b-95f2-bc5c00e4bd72",
+              "name": "Cultivate",
+              "sanitized": "cultivate",
+              "url": "/cards/cultivate",
+              "synergy": 0.07,
+              "inclusion": 19167,
+              "num_decks": 19167,
+              "potential_decks": 45856,
+              "trend_zscore": -1.5566631140826304
+            },
+            {
+              "id": "d74f59cd-0b58-4dbc-a4e7-742b012ba749",
+              "name": "Three Visits",
+              "sanitized": "three-visits",
+              "url": "/cards/three-visits",
+              "synergy": 0.14,
+              "inclusion": 16652,
+              "num_decks": 16652,
+              "potential_decks": 45856,
+              "trend_zscore": -0.47860787384502473
+            },
+            {
+              "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d",
+              "name": "Kodama's Reach",
+              "sanitized": "kodamas-reach",
+              "url": "/cards/kodamas-reach",
+              "synergy": 0.11,
+              "inclusion": 14977,
+              "num_decks": 14977,
+              "potential_decks": 45856,
+              "trend_zscore": -0.5523554924999508
+            },
+            {
+              "id": "b7c47024-5e08-4b17-b41a-7647f8b814b9",
+              "name": "Rampant Growth",
+              "sanitized": "rampant-growth",
+              "url": "/cards/rampant-growth",
+              "synergy": 0.04,
+              "inclusion": 10691,
+              "num_decks": 10691,
+              "potential_decks": 45856,
+              "trend_zscore": -1.0390409963059561
+            },
+            {
+              "id": "860c0808-3ec1-4182-bf83-783720a02780",
+              "name": "Skyshroud Claim",
+              "sanitized": "skyshroud-claim",
+              "url": "/cards/skyshroud-claim",
+              "synergy": 0.13,
+              "inclusion": 9517,
+              "num_decks": 9517,
+              "potential_decks": 45856,
+              "trend_zscore": -0.5207570210185343
+            },
+            {
+              "id": "eaadb067-4a77-4d6e-931d-447bd0c06594",
+              "name": "Majestic Genesis",
+              "sanitized": "majestic-genesis",
+              "url": "/cards/majestic-genesis",
+              "synergy": 0.12,
+              "inclusion": 6091,
+              "num_decks": 6091,
+              "potential_decks": 45856,
+              "trend_zscore": -0.0076990941040036035
+            },
+            {
+              "id": "175eb155-7262-4c2e-85c3-e0cc9be855e5",
+              "name": "Blasphemous Act",
+              "sanitized": "blasphemous-act",
+              "url": "/cards/blasphemous-act",
+              "synergy": -0.01,
+              "inclusion": 5597,
+              "num_decks": 5597,
+              "potential_decks": 45856,
+              "trend_zscore": 0.1419273274929115
+            },
+            {
+              "id": "3a9fb2db-228f-4d48-acdf-6330baf356c7",
+              "name": "Eerie Ultimatum",
+              "sanitized": "eerie-ultimatum",
+              "url": "/cards/eerie-ultimatum",
+              "synergy": 0.03,
+              "inclusion": 4843,
+              "num_decks": 4843,
+              "potential_decks": 45856,
+              "trend_zscore": -0.39900252303665057
+            },
+            {
+              "id": "7f1b99e0-ffb7-4f98-8ee5-4357bb79dd2e",
+              "name": "Last March of the Ents",
+              "sanitized": "last-march-of-the-ents",
+              "url": "/cards/last-march-of-the-ents",
+              "synergy": 0.08,
+              "inclusion": 4775,
+              "num_decks": 4775,
+              "potential_decks": 45856,
+              "trend_zscore": -0.48029521438885125
+            },
+            {
+              "id": "317686d8-b762-4598-b74a-8b1fa6b899ba",
+              "name": "Patriarch's Bidding",
+              "sanitized": "patriarchs-bidding",
+              "url": "/cards/patriarchs-bidding",
+              "synergy": 0.05,
+              "inclusion": 4468,
+              "num_decks": 4468,
+              "potential_decks": 45856,
+              "trend_zscore": -0.4848160785758134
+            },
+            {
+              "id": "af613b69-b9f6-4221-a21b-c8e4b0f010f1",
+              "name": "Kindred Dominance",
+              "sanitized": "kindred-dominance",
+              "url": "/cards/kindred-dominance",
+              "synergy": 0.04,
+              "inclusion": 4072,
+              "num_decks": 4072,
+              "potential_decks": 45856,
+              "trend_zscore": -0.3905892017598839
+            },
+            {
+              "id": "50c1d6ca-7789-46b5-bc89-85cc3915cb85",
+              "name": "Ruinous Ultimatum",
+              "sanitized": "ruinous-ultimatum",
+              "url": "/cards/ruinous-ultimatum",
+              "synergy": 0.01,
+              "inclusion": 3745,
+              "num_decks": 3745,
+              "potential_decks": 45856,
+              "trend_zscore": -0.17477520024770235
+            },
+            {
+              "id": "7cf2f3c7-66b2-48f6-97ef-09150903df7e",
+              "name": "Earthquake",
+              "sanitized": "earthquake",
+              "url": "/cards/earthquake",
+              "synergy": 0.07,
+              "inclusion": 3696,
+              "num_decks": 3696,
+              "potential_decks": 45856,
+              "trend_zscore": -0.36826505983923197
+            },
+            {
+              "id": "114d2180-093b-4838-97ad-badbc8ee50b0",
+              "name": "Farewell",
+              "sanitized": "farewell",
+              "url": "/cards/farewell",
+              "synergy": -0.0,
+              "inclusion": 3185,
+              "num_decks": 3185,
+              "potential_decks": 45856,
+              "trend_zscore": -0.506991525360578
+            },
+            {
+              "id": "3976affd-8c2b-499a-a946-b629c2ba59c7",
+              "name": "Explore",
+              "sanitized": "explore",
+              "url": "/cards/explore",
+              "synergy": 0.01,
+              "inclusion": 3106,
+              "num_decks": 3106,
+              "potential_decks": 45856,
+              "trend_zscore": -0.40081899964546336
+            },
+            {
+              "id": "efa9d2dc-b3b8-4475-bbfc-2db457ee4ffd",
+              "name": "Rishkar's Expertise",
+              "sanitized": "rishkars-expertise",
+              "url": "/cards/rishkars-expertise",
+              "synergy": 0.02,
+              "inclusion": 2417,
+              "num_decks": 2417,
+              "potential_decks": 45856,
+              "trend_zscore": -0.11065328034532493
+            }
+          ],
+          "header": "Sorceries",
+          "tag": "sorceries"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "c4589226-6072-409b-b598-ebd87f675a6a",
+              "name": "Urza's Incubator",
+              "sanitized": "urzas-incubator",
+              "url": "/cards/urzas-incubator",
+              "synergy": 0.31,
+              "inclusion": 21351,
+              "num_decks": 21351,
+              "potential_decks": 45856,
+              "trend_zscore": -0.9123917476178267
+            },
+            {
+              "id": "4bfa71d4-4125-4404-9c24-979401bae592",
+              "name": "Herald's Horn",
+              "sanitized": "heralds-horn",
+              "url": "/cards/heralds-horn",
+              "synergy": 0.26,
+              "inclusion": 20244,
+              "num_decks": 20244,
+              "potential_decks": 45856,
+              "trend_zscore": -2.5579598376935695
+            },
+            {
+              "id": "08005be9-fbf4-43e6-a742-b1fb8196c4a5",
+              "name": "Lightning Greaves",
+              "sanitized": "lightning-greaves",
+              "url": "/cards/lightning-greaves",
+              "synergy": 0.14,
+              "inclusion": 14080,
+              "num_decks": 14080,
+              "potential_decks": 45856,
+              "trend_zscore": -0.9710708373680146
+            },
+            {
+              "id": "6340e0f3-7f9c-4d71-8daf-e1be5505eb5b",
+              "name": "The Great Henge",
+              "sanitized": "the-great-henge",
+              "url": "/cards/the-great-henge",
+              "synergy": 0.17,
+              "inclusion": 10337,
+              "num_decks": 10337,
+              "potential_decks": 45856,
+              "trend_zscore": -0.141517668925454
+            },
+            {
+              "id": "2a499b65-8a7e-4fbc-a09b-826b8454d857",
+              "name": "Fist of Suns",
+              "sanitized": "fist-of-suns",
+              "url": "/cards/fist-of-suns",
+              "synergy": 0.12,
+              "inclusion": 7978,
+              "num_decks": 7978,
+              "potential_decks": 45856,
+              "trend_zscore": -1.1805777347624409
+            },
+            {
+              "id": "1969b151-3192-4d35-80ca-c4e180601ec8",
+              "name": "Swiftfoot Boots",
+              "sanitized": "swiftfoot-boots",
+              "url": "/cards/swiftfoot-boots",
+              "synergy": -0.01,
+              "inclusion": 5120,
+              "num_decks": 5120,
+              "potential_decks": 45856,
+              "trend_zscore": -0.5508903328307047
+            },
+            {
+              "id": "27223ee4-970a-438a-beff-a1b13b14aff4",
+              "name": "Monster Manual",
+              "sanitized": "monster-manual",
+              "url": "/cards/monster-manual",
+              "synergy": 0.09,
+              "inclusion": 4962,
+              "num_decks": 4962,
+              "potential_decks": 45856,
+              "trend_zscore": -0.30501244664381655
+            },
+            {
+              "id": "d2312a56-088f-42f9-9bd2-7b0b94935236",
+              "name": "Dragon Arch",
+              "sanitized": "dragon-arch",
+              "url": "/cards/dragon-arch",
+              "synergy": 0.09,
+              "inclusion": 4746,
+              "num_decks": 4746,
+              "potential_decks": 45856,
+              "trend_zscore": -0.3018024007410234
+            },
+            {
+              "id": "1246c42d-57c0-4cba-959a-15ad89d8a50b",
+              "name": "Maskwood Nexus",
+              "sanitized": "maskwood-nexus",
+              "url": "/cards/maskwood-nexus",
+              "synergy": 0.02,
+              "inclusion": 3567,
+              "num_decks": 3567,
+              "potential_decks": 45856,
+              "trend_zscore": 1.2968314266628327
+            },
+            {
+              "id": "efa6944e-b5e2-4584-ae37-f5b59a8ec75e",
+              "name": "Vanquisher's Banner",
+              "sanitized": "vanquishers-banner",
+              "url": "/cards/vanquishers-banner",
+              "synergy": -0.02,
+              "inclusion": 2380,
+              "num_decks": 2380,
+              "potential_decks": 45856,
+              "trend_zscore": -0.178345230105964
+            }
+          ],
+          "header": "Utility Artifacts",
+          "tag": "utilityartifacts"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "b1ad91db-5f16-4392-baf1-f8400ec11e0a",
+              "name": "Call the Spirit Dragons",
+              "sanitized": "call-the-spirit-dragons",
+              "url": "/cards/call-the-spirit-dragons",
+              "synergy": 0.43,
+              "inclusion": 16506,
+              "num_decks": 16506,
+              "potential_decks": 33121,
+              "trend_zscore": -0.3736688536517537
+            },
+            {
+              "id": "b58c4033-f764-42f6-966f-b7202a2babbf",
+              "name": "Garruk's Uprising",
+              "sanitized": "garruks-uprising",
+              "url": "/cards/garruks-uprising",
+              "synergy": 0.33,
+              "inclusion": 20952,
+              "num_decks": 20952,
+              "potential_decks": 45856,
+              "trend_zscore": -0.2751928486881302
+            },
+            {
+              "id": "c2a6453e-a373-44ec-807a-15c0c8b1af57",
+              "name": "Rhythm of the Wild",
+              "sanitized": "rhythm-of-the-wild",
+              "url": "/cards/rhythm-of-the-wild",
+              "synergy": 0.32,
+              "inclusion": 19396,
+              "num_decks": 19396,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6080626446864947
+            },
+            {
+              "id": "8d264ad1-10a3-41ba-9740-48f2c07a0ec3",
+              "name": "Kindred Discovery",
+              "sanitized": "kindred-discovery",
+              "url": "/cards/kindred-discovery",
+              "synergy": 0.14,
+              "inclusion": 11339,
+              "num_decks": 11339,
+              "potential_decks": 45856,
+              "trend_zscore": -0.6698774210627315
+            },
+            {
+              "id": "d7a6f4dd-29c9-4084-a622-098b197a6eb7",
+              "name": "Crucible of Fire",
+              "sanitized": "crucible-of-fire",
+              "url": "/cards/crucible-of-fire",
+              "synergy": 0.17,
+              "inclusion": 8692,
+              "num_decks": 8692,
+              "potential_decks": 45856,
+              "trend_zscore": -1.02374708736754
+            },
+            {
+              "id": "2d5e991f-23b2-4db0-a452-7755125b1fd2",
+              "name": "Up the Beanstalk",
+              "sanitized": "up-the-beanstalk",
+              "url": "/cards/up-the-beanstalk",
+              "synergy": 0.13,
+              "inclusion": 7794,
+              "num_decks": 7794,
+              "potential_decks": 45856,
+              "trend_zscore": -0.649696182383885
+            },
+            {
+              "id": "4ddd4477-f8c9-4d05-9177-f8344ba8f40b",
+              "name": "Encroaching Dragonstorm",
+              "sanitized": "encroaching-dragonstorm",
+              "url": "/cards/encroaching-dragonstorm",
+              "synergy": 0.14,
+              "inclusion": 5538,
+              "num_decks": 5538,
+              "potential_decks": 33579,
+              "trend_zscore": -0.032203409894201854
+            },
+            {
+              "id": "ef4fa4e8-39e8-47a6-b975-ff5d46e59edd",
+              "name": "Mirari's Wake",
+              "sanitized": "miraris-wake",
+              "url": "/cards/miraris-wake",
+              "synergy": 0.07,
+              "inclusion": 7176,
+              "num_decks": 7176,
+              "potential_decks": 45856,
+              "trend_zscore": -0.7316730567195397
+            },
+            {
+              "id": "8efbc925-54ac-4dda-82af-9091b1cf2fda",
+              "name": "Elemental Bond",
+              "sanitized": "elemental-bond",
+              "url": "/cards/elemental-bond",
+              "synergy": 0.12,
+              "inclusion": 6898,
+              "num_decks": 6898,
+              "potential_decks": 45856,
+              "trend_zscore": 0.02991727121215475
+            },
+            {
+              "id": "e2c2a069-7553-4879-abfb-b2aa3349e4b8",
+              "name": "Breaching Dragonstorm",
+              "sanitized": "breaching-dragonstorm",
+              "url": "/cards/breaching-dragonstorm",
+              "synergy": 0.1,
+              "inclusion": 4022,
+              "num_decks": 4022,
+              "potential_decks": 33298,
+              "trend_zscore": 0.055794709818303645
+            },
+            {
+              "id": "bf6e59be-f959-4f4a-8c2d-b7c441e88135",
+              "name": "Leyline of the Guildpact",
+              "sanitized": "leyline-of-the-guildpact",
+              "url": "/cards/leyline-of-the-guildpact",
+              "synergy": -0.02,
+              "inclusion": 5465,
+              "num_decks": 5465,
+              "potential_decks": 45856,
+              "trend_zscore": -0.39806466035919313
+            },
+            {
+              "id": "f419710e-3a73-4db0-bf2e-e76730f22c4d",
+              "name": "Frontier Siege",
+              "sanitized": "frontier-siege",
+              "url": "/cards/frontier-siege",
+              "synergy": 0.1,
+              "inclusion": 5222,
+              "num_decks": 5222,
+              "potential_decks": 45856,
+              "trend_zscore": -0.4704795408796826
+            },
+            {
+              "id": "c99c5707-d5f2-4675-bfca-e801e6b0f627",
+              "name": "Aggravated Assault",
+              "sanitized": "aggravated-assault",
+              "url": "/cards/aggravated-assault",
+              "synergy": 0.09,
+              "inclusion": 5126,
+              "num_decks": 5126,
+              "potential_decks": 45856,
+              "trend_zscore": 0.662745213582699
+            },
+            {
+              "id": "a750aabb-9788-494a-841f-bf75717970a7",
+              "name": "Frostcliff Siege",
+              "sanitized": "frostcliff-siege",
+              "url": "/cards/frostcliff-siege",
+              "synergy": 0.08,
+              "inclusion": 3340,
+              "num_decks": 3340,
+              "potential_decks": 33579,
+              "trend_zscore": 0.08112231826911771
+            },
+            {
+              "id": "455f4c96-684b-4b14-bd21-6799da2e1fa7",
+              "name": "Roiling Dragonstorm",
+              "sanitized": "roiling-dragonstorm",
+              "url": "/cards/roiling-dragonstorm",
+              "synergy": 0.08,
+              "inclusion": 3278,
+              "num_decks": 3278,
+              "potential_decks": 33579,
+              "trend_zscore": 0.08859533221601519
+            },
+            {
+              "id": "6ada256f-2e55-4c1f-b4d3-d7b10b498956",
+              "name": "Sylvan Library",
+              "sanitized": "sylvan-library",
+              "url": "/cards/sylvan-library",
+              "synergy": 0.04,
+              "inclusion": 3881,
+              "num_decks": 3881,
+              "potential_decks": 45856,
+              "trend_zscore": 0.16022278932019648
+            },
+            {
+              "id": "9e93381f-627f-41b6-b1b6-45d712a44d8e",
+              "name": "Defense of the Heart",
+              "sanitized": "defense-of-the-heart",
+              "url": "/cards/defense-of-the-heart",
+              "synergy": 0.05,
+              "inclusion": 3643,
+              "num_decks": 3643,
+              "potential_decks": 45856,
+              "trend_zscore": 0.11228889069637508
+            },
+            {
+              "id": "b88c530a-abc3-4cc4-8a48-5b76e1504a3c",
+              "name": "Steely Resolve",
+              "sanitized": "steely-resolve",
+              "url": "/cards/steely-resolve",
+              "synergy": 0.06,
+              "inclusion": 3234,
+              "num_decks": 3234,
+              "potential_decks": 45856,
+              "trend_zscore": 0.07188640908127024
+            },
+            {
+              "id": "d54cc838-d79d-433a-99fb-d6e4d1c1431d",
+              "name": "Dragonback Assault",
+              "sanitized": "dragonback-assault",
+              "url": "/cards/dragonback-assault",
+              "synergy": 0.05,
+              "inclusion": 2217,
+              "num_decks": 2217,
+              "potential_decks": 33503,
+              "trend_zscore": -0.4618657991516059
+            },
+            {
+              "id": "40140991-cffa-4b52-9a25-37e9a8aa9ddd",
+              "name": "Mystic Remora",
+              "sanitized": "mystic-remora",
+              "url": "/cards/mystic-remora",
+              "synergy": -0.04,
+              "inclusion": 2938,
+              "num_decks": 2938,
+              "potential_decks": 45856,
+              "trend_zscore": -0.5142470137065589
+            },
+            {
+              "id": "a45b4ca9-4355-4690-84c3-a7d44c367dbf",
+              "name": "Sneak Attack",
+              "sanitized": "sneak-attack",
+              "url": "/cards/sneak-attack",
+              "synergy": 0.05,
+              "inclusion": 2844,
+              "num_decks": 2844,
+              "potential_decks": 45856,
+              "trend_zscore": 0.28493097270373197
+            },
+            {
+              "id": "b8c66fab-7494-42b1-bc4e-dae85a48fa41",
+              "name": "Black Market Connections",
+              "sanitized": "black-market-connections",
+              "url": "/cards/black-market-connections",
+              "synergy": 0.01,
+              "inclusion": 2764,
+              "num_decks": 2764,
+              "potential_decks": 45856,
+              "trend_zscore": 0.7131883217976386
+            },
+            {
+              "id": "162fcdec-bf3c-43ba-9ada-212f7dec5fbd",
+              "name": "Monstrous Vortex",
+              "sanitized": "monstrous-vortex",
+              "url": "/cards/monstrous-vortex",
+              "synergy": 0.05,
+              "inclusion": 2686,
+              "num_decks": 2686,
+              "potential_decks": 44685,
+              "trend_zscore": -0.28070639155182664
+            },
+            {
+              "id": "2359b670-41f0-4ec7-8db9-3f87f7577bc3",
+              "name": "Leyline of Mutation",
+              "sanitized": "leyline-of-mutation",
+              "url": "/cards/leyline-of-mutation",
+              "synergy": 0.02,
+              "inclusion": 2244,
+              "num_decks": 2244,
+              "potential_decks": 41499,
+              "trend_zscore": -0.41784507332092835
+            }
+          ],
+          "header": "Enchantments",
+          "tag": "enchantments"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "a98f71a0-7c99-4cee-8f70-877e698cca84",
+              "name": "Invasion of Tarkir",
+              "sanitized": "invasion-of-tarkir",
+              "url": "/cards/invasion-of-tarkir",
+              "cards": [
+                {
+                  "name": "Invasion of Tarkir",
+                  "url": "invasion-of-tarkir"
+                },
+                {
+                  "name": "Defiant Thundermaw",
+                  "url": "invasion-of-tarkir"
+                }
+              ],
+              "synergy": 0.06,
+              "inclusion": 2979,
+              "num_decks": 2979,
+              "potential_decks": 45856,
+              "trend_zscore": -0.21218373709240745
+            }
+          ],
+          "header": "Battles",
+          "tag": "battles"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "192452f8-93c2-4a20-a52b-0093741a9e45",
+              "name": "Sarkhan Unbroken",
+              "sanitized": "sarkhan-unbroken",
+              "url": "/cards/sarkhan-unbroken",
+              "synergy": 0.21,
+              "inclusion": 10904,
+              "num_decks": 10904,
+              "potential_decks": 45856,
+              "trend_zscore": -1.0101051021044072
+            },
+            {
+              "id": "3553a70e-75de-4a8c-9b20-92cd4a317101",
+              "name": "Sarkhan, Fireblood",
+              "sanitized": "sarkhan-fireblood",
+              "url": "/cards/sarkhan-fireblood",
+              "synergy": 0.1,
+              "inclusion": 5255,
+              "num_decks": 5255,
+              "potential_decks": 45856,
+              "trend_zscore": -0.009627363618508631
+            },
+            {
+              "id": "b7505068-484e-4844-b3dd-89c28f18275d",
+              "name": "Sivitri, Dragon Master",
+              "sanitized": "sivitri-dragon-master",
+              "url": "/cards/sivitri-dragon-master",
+              "synergy": 0.09,
+              "inclusion": 4899,
+              "num_decks": 4899,
+              "potential_decks": 45856,
+              "trend_zscore": -0.060689258691230055
+            },
+            {
+              "id": "7a61b1a6-a75f-47b0-b215-de9708b6d773",
+              "name": "Kiora, Behemoth Beckoner",
+              "sanitized": "kiora-behemoth-beckoner",
+              "url": "/cards/kiora-behemoth-beckoner",
+              "synergy": 0.05,
+              "inclusion": 2604,
+              "num_decks": 2604,
+              "potential_decks": 45856,
+              "trend_zscore": -0.03850083111577581
+            },
+            {
+              "id": "2aced16a-ebbd-47bb-a4c4-9454afa9971c",
+              "name": "Sarkhan the Masterless",
+              "sanitized": "sarkhan-the-masterless",
+              "url": "/cards/sarkhan-the-masterless",
+              "synergy": 0.04,
+              "inclusion": 2526,
+              "num_decks": 2526,
+              "potential_decks": 45856,
+              "trend_zscore": -0.22843490827857227
+            }
+          ],
+          "header": "Planeswalkers",
+          "tag": "planeswalkers"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "257a5ae9-f754-4c45-a47d-5196f1b625b7",
+              "name": "Crucible of the Spirit Dragon",
+              "sanitized": "crucible-of-the-spirit-dragon",
+              "url": "/cards/crucible-of-the-spirit-dragon",
+              "synergy": 0.2,
+              "inclusion": 10556,
+              "num_decks": 10556,
+              "potential_decks": 45856,
+              "trend_zscore": -1.5041508007933022
+            },
+            {
+              "id": "e2a27742-08c1-4153-af7f-25a7a98f585e",
+              "name": "Reliquary Tower",
+              "sanitized": "reliquary-tower",
+              "url": "/cards/reliquary-tower",
+              "synergy": -0.04,
+              "inclusion": 9939,
+              "num_decks": 9939,
+              "potential_decks": 45856,
+              "trend_zscore": -1.023869532252973
+            },
+            {
+              "id": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
+              "name": "Three Tree City",
+              "sanitized": "three-tree-city",
+              "url": "/cards/three-tree-city",
+              "synergy": 0.05,
+              "inclusion": 5565,
+              "num_decks": 5565,
+              "potential_decks": 43391,
+              "trend_zscore": -0.17303759719309453
+            },
+            {
+              "id": "2135ac5a-187b-4dc9-8f82-34e8d1603416",
+              "name": "Boseiju, Who Endures",
+              "sanitized": "boseiju-who-endures",
+              "url": "/cards/boseiju-who-endures",
+              "synergy": 0.01,
+              "inclusion": 5348,
+              "num_decks": 5348,
+              "potential_decks": 45856,
+              "trend_zscore": 0.08993273725220233
+            },
+            {
+              "id": "d44bccbf-6fab-46e4-8ddb-6577e27ec6e8",
+              "name": "Mistrise Village",
+              "sanitized": "mistrise-village",
+              "url": "/cards/mistrise-village",
+              "synergy": 0.07,
+              "inclusion": 3488,
+              "num_decks": 3488,
+              "potential_decks": 33503,
+              "trend_zscore": -0.0005583639291746769
+            },
+            {
+              "id": "2f3fbd9b-91ab-4691-a916-e20db8ebc513",
+              "name": "Cascading Cataracts",
+              "sanitized": "cascading-cataracts",
+              "url": "/cards/cascading-cataracts",
+              "synergy": -0.07,
+              "inclusion": 3876,
+              "num_decks": 3876,
+              "potential_decks": 45856,
+              "trend_zscore": -0.33176888321238596
+            },
+            {
+              "id": "4e4b6e22-93b2-4896-bba5-0ceaa5d8ea3c",
+              "name": "Yavimaya, Cradle of Growth",
+              "sanitized": "yavimaya-cradle-of-growth",
+              "url": "/cards/yavimaya-cradle-of-growth",
+              "synergy": -0.02,
+              "inclusion": 3706,
+              "num_decks": 3706,
+              "potential_decks": 45856,
+              "trend_zscore": 0.2909348907991881
+            },
+            {
+              "id": "dd148edc-9e43-41aa-bb50-f912115d3e72",
+              "name": "Arena of Glory",
+              "sanitized": "arena-of-glory",
+              "url": "/cards/arena-of-glory",
+              "synergy": 0.07,
+              "inclusion": 3500,
+              "num_decks": 3500,
+              "potential_decks": 44648,
+              "trend_zscore": -0.1814166115406623
+            },
+            {
+              "id": "1024f555-e0d7-48ac-b86e-c87290eac832",
+              "name": "Temple of the False God",
+              "sanitized": "temple-of-the-false-god",
+              "url": "/cards/temple-of-the-false-god",
+              "synergy": 0.01,
+              "inclusion": 3106,
+              "num_decks": 3106,
+              "potential_decks": 45856,
+              "trend_zscore": -0.46688344992806474
+            }
+          ],
+          "header": "Utility Lands",
+          "tag": "utilitylands"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "870ec754-a76c-40ea-9b81-81b3dca1f62c",
+              "name": "Sol Ring",
+              "sanitized": "sol-ring",
+              "url": "/cards/sol-ring",
+              "synergy": 0.1,
+              "inclusion": 41016,
+              "num_decks": 41016,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "7811dd72-61b9-4067-ac20-cea153e625d2",
+              "name": "Arcane Signet",
+              "sanitized": "arcane-signet",
+              "url": "/cards/arcane-signet",
+              "synergy": 0.05,
+              "inclusion": 36866,
+              "num_decks": 36866,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "68625010-3e4e-4400-b503-bf381a7fd81b",
+              "name": "Chromatic Lantern",
+              "sanitized": "chromatic-lantern",
+              "url": "/cards/chromatic-lantern",
+              "synergy": 0.03,
+              "inclusion": 24517,
+              "num_decks": 24517,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "3ee80876-6e87-46c4-a6fd-ff6752db3032",
+              "name": "Dragon's Hoard",
+              "sanitized": "dragons-hoard",
+              "url": "/cards/dragons-hoard",
+              "synergy": 0.47,
+              "inclusion": 24385,
+              "num_decks": 24385,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "a851d2d3-7e93-4887-bee5-4d6c9aaf9419",
+              "name": "Mox Jasper",
+              "sanitized": "mox-jasper",
+              "url": "/cards/mox-jasper",
+              "synergy": 0.35,
+              "inclusion": 13856,
+              "num_decks": 13856,
+              "potential_decks": 35121,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "385b9f5e-81dd-49f6-a644-59d53245e3dc",
+              "name": "Fellwar Stone",
+              "sanitized": "fellwar-stone",
+              "url": "/cards/fellwar-stone",
+              "synergy": 0.01,
+              "inclusion": 14968,
+              "num_decks": 14968,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "9a1c2cdd-353c-4747-bf0e-b995dd37ffca",
+              "name": "Orb of Dragonkind",
+              "sanitized": "orb-of-dragonkind",
+              "url": "/cards/orb-of-dragonkind",
+              "synergy": 0.21,
+              "inclusion": 10765,
+              "num_decks": 10765,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "7f50aa6e-ce6a-4479-9725-202926245f2c",
+              "name": "Dragonstorm Globe",
+              "sanitized": "dragonstorm-globe",
+              "url": "/cards/dragonstorm-globe",
+              "synergy": 0.2,
+              "inclusion": 7655,
+              "num_decks": 7655,
+              "potential_decks": 33298,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "6db2741d-2722-4eb7-b09d-0d81649c7ca2",
+              "name": "Carnelian Orb of Dragonkind",
+              "sanitized": "carnelian-orb-of-dragonkind",
+              "url": "/cards/carnelian-orb-of-dragonkind",
+              "synergy": 0.19,
+              "inclusion": 10098,
+              "num_decks": 10098,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "a0d50603-e31f-4cd7-b4b6-49847d99eb2e",
+              "name": "Commander's Sphere",
+              "sanitized": "commanders-sphere",
+              "url": "/cards/commanders-sphere",
+              "synergy": 0.04,
+              "inclusion": 8954,
+              "num_decks": 8954,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "8e45cd37-bf97-4742-978d-96f96ed653cd",
+              "name": "Firdoch Core",
+              "sanitized": "firdoch-core",
+              "url": "/cards/firdoch-core",
+              "synergy": 0.12,
+              "inclusion": 1790,
+              "num_decks": 1790,
+              "potential_decks": 12048,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "1b32bae4-65e4-4bdb-8bc5-b98a5aac1568",
+              "name": "Jade Orb of Dragonkind",
+              "sanitized": "jade-orb-of-dragonkind",
+              "url": "/cards/jade-orb-of-dragonkind",
+              "synergy": 0.1,
+              "inclusion": 5230,
+              "num_decks": 5230,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "a88c7713-b3a9-4685-b1d3-623d35b62365",
+              "name": "Herd Heirloom",
+              "sanitized": "herd-heirloom",
+              "url": "/cards/herd-heirloom",
+              "synergy": 0.09,
+              "inclusion": 3575,
+              "num_decks": 3575,
+              "potential_decks": 33298,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "0fbbab5f-657a-4e6a-8bdd-69f11547fe25",
+              "name": "Timeless Lotus",
+              "sanitized": "timeless-lotus",
+              "url": "/cards/timeless-lotus",
+              "synergy": -0.02,
+              "inclusion": 4176,
+              "num_decks": 4176,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "3af78d76-ad5c-44ba-880d-b834bcde5398",
+              "name": "Chromatic Orrery",
+              "sanitized": "chromatic-orrery",
+              "url": "/cards/chromatic-orrery",
+              "synergy": -0.01,
+              "inclusion": 3524,
+              "num_decks": 3524,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "c1a31d52-a407-4ded-bfca-cc812f11afa0",
+              "name": "Mana Vault",
+              "sanitized": "mana-vault",
+              "url": "/cards/mana-vault",
+              "synergy": 0.01,
+              "inclusion": 3392,
+              "num_decks": 3392,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "81669ca8-3f20-45e6-b088-65969dcd93d1",
+              "name": "Patchwork Banner",
+              "sanitized": "patchwork-banner",
+              "url": "/cards/patchwork-banner",
+              "synergy": 0.01,
+              "inclusion": 3183,
+              "num_decks": 3183,
+              "potential_decks": 43214,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "26ed684b-e3a1-421d-8cfd-c5eee673a3a1",
+              "name": "Lapis Orb of Dragonkind",
+              "sanitized": "lapis-orb-of-dragonkind",
+              "url": "/cards/lapis-orb-of-dragonkind",
+              "synergy": 0.06,
+              "inclusion": 3024,
+              "num_decks": 3024,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "f340cbf7-5bbe-45b9-a4bf-d1caa500ff93",
+              "name": "Chrome Mox",
+              "sanitized": "chrome-mox",
+              "url": "/cards/chrome-mox",
+              "synergy": -0.01,
+              "inclusion": 2559,
+              "num_decks": 2559,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "71b11bf4-35ab-4028-961f-5180a12dac82",
+              "name": "Thought Vessel",
+              "sanitized": "thought-vessel",
+              "url": "/cards/thought-vessel",
+              "synergy": -0.02,
+              "inclusion": 2555,
+              "num_decks": 2555,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            }
+          ],
+          "header": "Mana Artifacts",
+          "tag": "manaartifacts"
+        },
+        {
+          "cardviews": [
+            {
+              "id": "c46a217c-0ed2-4b3c-9a01-ee38d12d76f3",
+              "name": "Command Tower",
+              "sanitized": "command-tower",
+              "url": "/cards/command-tower",
+              "synergy": 0.05,
+              "inclusion": 42694,
+              "num_decks": 42694,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "a642c7b1-d4d1-4125-a66d-560438e5ee51",
+              "name": "Mountain",
+              "sanitized": "mountain",
+              "url": "/cards/mountain",
+              "synergy": 0.07,
+              "inclusion": 38709,
+              "num_decks": 38709,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "f169dfb2-e4c8-46e9-8591-e51bb82da082",
+              "name": "Forest",
+              "sanitized": "forest",
+              "url": "/cards/forest",
+              "synergy": 0.02,
+              "inclusion": 38113,
+              "num_decks": 38113,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "77b88bb8-6bd9-4632-b937-89468fcb5e6a",
+              "name": "Island",
+              "sanitized": "island",
+              "url": "/cards/island",
+              "synergy": -0.01,
+              "inclusion": 35574,
+              "num_decks": 35574,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "51fe930f-2b5a-4b1e-9007-6ee74fb44715",
+              "name": "Swamp",
+              "sanitized": "swamp",
+              "url": "/cards/swamp",
+              "synergy": 0.0,
+              "inclusion": 34730,
+              "num_decks": 34730,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "d85d0f25-a24a-4de0-9b8b-93fb5017bce9",
+              "name": "Plains",
+              "sanitized": "plains",
+              "url": "/cards/plains",
+              "synergy": -0.02,
+              "inclusion": 34578,
+              "num_decks": 34578,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "d0c552da-874e-49eb-b221-47220b8b7786",
+              "name": "Haven of the Spirit Dragon",
+              "sanitized": "haven-of-the-spirit-dragon",
+              "url": "/cards/haven-of-the-spirit-dragon",
+              "synergy": 0.59,
+              "inclusion": 30481,
+              "num_decks": 30481,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "7db2934a-43a0-46ad-8380-ff6703f8fd6d",
+              "name": "Exotic Orchard",
+              "sanitized": "exotic-orchard",
+              "url": "/cards/exotic-orchard",
+              "synergy": -0.03,
+              "inclusion": 27696,
+              "num_decks": 27696,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "9335e773-4b45-4b91-8140-5159fe7e0395",
+              "name": "Path of Ancestry",
+              "sanitized": "path-of-ancestry",
+              "url": "/cards/path-of-ancestry",
+              "synergy": 0.16,
+              "inclusion": 27407,
+              "num_decks": 27407,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "c4e90bfb-d9a5-48a9-9ff9-b0f50a813eee",
+              "name": "Maelstrom of the Spirit Dragon",
+              "sanitized": "maelstrom-of-the-spirit-dragon",
+              "url": "/cards/maelstrom-of-the-spirit-dragon",
+              "synergy": 0.45,
+              "inclusion": 17079,
+              "num_decks": 17079,
+              "potential_decks": 33579,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "3aad15a2-8a1b-4460-9b06-e85863081878",
+              "name": "Cavern of Souls",
+              "sanitized": "cavern-of-souls",
+              "url": "/cards/cavern-of-souls",
+              "synergy": 0.31,
+              "inclusion": 22070,
+              "num_decks": 22070,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "69be21b4-c613-47c6-ba57-f4785861af3e",
+              "name": "Stomping Ground",
+              "sanitized": "stomping-ground",
+              "url": "/cards/stomping-ground",
+              "synergy": 0.18,
+              "inclusion": 21894,
+              "num_decks": 21894,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1",
+              "name": "Ketria Triome",
+              "sanitized": "ketria-triome",
+              "url": "/cards/ketria-triome",
+              "synergy": 0.17,
+              "inclusion": 18526,
+              "num_decks": 18526,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "3c750d5a-f743-41ff-b5ba-02025ca0bec2",
+              "name": "Breeding Pool",
+              "sanitized": "breeding-pool",
+              "url": "/cards/breeding-pool",
+              "synergy": 0.09,
+              "inclusion": 18340,
+              "num_decks": 18340,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "b66daa94-d367-4812-9f18-f35378c1febb",
+              "name": "Steam Vents",
+              "sanitized": "steam-vents",
+              "url": "/cards/steam-vents",
+              "synergy": 0.16,
+              "inclusion": 18135,
+              "num_decks": 18135,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "4e11ea8a-f895-438d-a3b7-f070238e4161",
+              "name": "Wooded Foothills",
+              "sanitized": "wooded-foothills",
+              "url": "/cards/wooded-foothills",
+              "synergy": 0.13,
+              "inclusion": 18096,
+              "num_decks": 18096,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "45b92924-baa1-4c9b-9932-9a5eda8f3446",
+              "name": "Overgrown Tomb",
+              "sanitized": "overgrown-tomb",
+              "url": "/cards/overgrown-tomb",
+              "synergy": 0.11,
+              "inclusion": 18018,
+              "num_decks": 18018,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "6da63cc5-4624-4491-abd9-9b600c3fefe2",
+              "name": "Blood Crypt",
+              "sanitized": "blood-crypt",
+              "url": "/cards/blood-crypt",
+              "synergy": 0.16,
+              "inclusion": 17234,
+              "num_decks": 17234,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "6cdd2a74-63b3-4ff2-9c5a-a85dee63c3c9",
+              "name": "Temple Garden",
+              "sanitized": "temple-garden",
+              "url": "/cards/temple-garden",
+              "synergy": 0.08,
+              "inclusion": 17171,
+              "num_decks": 17171,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "8b4e2642-3c87-4708-b9b4-2e7f7359ac7d",
+              "name": "Sacred Foundry",
+              "sanitized": "sacred-foundry",
+              "url": "/cards/sacred-foundry",
+              "synergy": 0.13,
+              "inclusion": 16514,
+              "num_decks": 16514,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "bd1d13f7-fd38-4f0b-a8e0-1eac78668117",
+              "name": "Windswept Heath",
+              "sanitized": "windswept-heath",
+              "url": "/cards/windswept-heath",
+              "synergy": 0.07,
+              "inclusion": 16000,
+              "num_decks": 16000,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "579743fe-f71e-4cb2-8629-d6b02ed1591d",
+              "name": "Bloodstained Mire",
+              "sanitized": "bloodstained-mire",
+              "url": "/cards/bloodstained-mire",
+              "synergy": 0.13,
+              "inclusion": 15901,
+              "num_decks": 15901,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "88231c0d-0cc8-44ec-bf95-81d1710ac141",
+              "name": "Misty Rainforest",
+              "sanitized": "misty-rainforest",
+              "url": "/cards/misty-rainforest",
+              "synergy": 0.07,
+              "inclusion": 15651,
+              "num_decks": 15651,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "25ac5405-df7b-4097-914a-022cb18e20d4",
+              "name": "Arid Mesa",
+              "sanitized": "arid-mesa",
+              "url": "/cards/arid-mesa",
+              "synergy": 0.12,
+              "inclusion": 15610,
+              "num_decks": 15610,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "94c229ea-90da-4aa0-bfda-b162fb3b5b8b",
+              "name": "Verdant Catacombs",
+              "sanitized": "verdant-catacombs",
+              "url": "/cards/verdant-catacombs",
+              "synergy": 0.08,
+              "inclusion": 15258,
+              "num_decks": 15258,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "71e491c5-8c07-449b-b2f1-ffa052e6d311",
+              "name": "Scalding Tarn",
+              "sanitized": "scalding-tarn",
+              "url": "/cards/scalding-tarn",
+              "synergy": 0.11,
+              "inclusion": 15214,
+              "num_decks": 15214,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "a70cb6d9-3955-4064-917b-11dec26440c5",
+              "name": "The World Tree",
+              "sanitized": "the-world-tree",
+              "url": "/cards/the-world-tree",
+              "synergy": 0.04,
+              "inclusion": 14330,
+              "num_decks": 14330,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "18a1b3f5-473d-45ca-be0d-e67e77ba30ce",
+              "name": "Reflecting Pool",
+              "sanitized": "reflecting-pool",
+              "url": "/cards/reflecting-pool",
+              "synergy": 0.14,
+              "inclusion": 13752,
+              "num_decks": 13752,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "7f5ad03d-77ae-4e06-96f2-4f03bdfbb226",
+              "name": "Unclaimed Territory",
+              "sanitized": "unclaimed-territory",
+              "url": "/cards/unclaimed-territory",
+              "synergy": 0.11,
+              "inclusion": 13510,
+              "num_decks": 13510,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "75fdce80-e338-4a50-bdc6-786511feaeef",
+              "name": "Ziatora's Proving Ground",
+              "sanitized": "ziatoras-proving-ground",
+              "url": "/cards/ziatoras-proving-ground",
+              "synergy": 0.12,
+              "inclusion": 13479,
+              "num_decks": 13479,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "8f85e12c-196b-4459-b81f-0c9c854e9f57",
+              "name": "Flooded Strand",
+              "sanitized": "flooded-strand",
+              "url": "/cards/flooded-strand",
+              "synergy": 0.05,
+              "inclusion": 13470,
+              "num_decks": 13470,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "5b8170dc-6a90-46fc-9989-7575f3d402b5",
+              "name": "Watery Grave",
+              "sanitized": "watery-grave",
+              "url": "/cards/watery-grave",
+              "synergy": 0.05,
+              "inclusion": 13252,
+              "num_decks": 13252,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "e056b55f-82ed-4fe0-ab0c-bb20fa4a218a",
+              "name": "Hallowed Fountain",
+              "sanitized": "hallowed-fountain",
+              "url": "/cards/hallowed-fountain",
+              "synergy": 0.03,
+              "inclusion": 13172,
+              "num_decks": 13172,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "6e288374-2b71-4ace-b1d2-a19fee6cb4af",
+              "name": "Polluted Delta",
+              "sanitized": "polluted-delta",
+              "url": "/cards/polluted-delta",
+              "synergy": 0.06,
+              "inclusion": 13140,
+              "num_decks": 13140,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "98563d19-fa5d-4395-ba6c-2bd724d9c410",
+              "name": "Secluded Courtyard",
+              "sanitized": "secluded-courtyard",
+              "url": "/cards/secluded-courtyard",
+              "synergy": 0.09,
+              "inclusion": 12775,
+              "num_decks": 12775,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "26d40e03-6de4-4373-9fbf-04c1dd79e995",
+              "name": "Jetmir's Garden",
+              "sanitized": "jetmirs-garden",
+              "url": "/cards/jetmirs-garden",
+              "synergy": 0.08,
+              "inclusion": 12648,
+              "num_decks": 12648,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "9db3ba6d-eb7f-4f5b-9a3b-c6239c3baa42",
+              "name": "Marsh Flats",
+              "sanitized": "marsh-flats",
+              "url": "/cards/marsh-flats",
+              "synergy": 0.05,
+              "inclusion": 12520,
+              "num_decks": 12520,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "8c542ea4-98c3-4c2d-9066-205ab7aa697a",
+              "name": "Godless Shrine",
+              "sanitized": "godless-shrine",
+              "url": "/cards/godless-shrine",
+              "synergy": 0.02,
+              "inclusion": 12342,
+              "num_decks": 12342,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "cc520518-2063-4b57-a0d4-10cf62a7175e",
+              "name": "Zagoth Triome",
+              "sanitized": "zagoth-triome",
+              "url": "/cards/zagoth-triome",
+              "synergy": 0.05,
+              "inclusion": 11674,
+              "num_decks": 11674,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "748e6a61-9c1f-4225-9f04-e54002f63ac3",
+              "name": "Savai Triome",
+              "sanitized": "savai-triome",
+              "url": "/cards/savai-triome",
+              "synergy": 0.09,
+              "inclusion": 11237,
+              "num_decks": 11237,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "2b74bb81-fb9a-40e5-a941-e517430b52f5",
+              "name": "Indatha Triome",
+              "sanitized": "indatha-triome",
+              "url": "/cards/indatha-triome",
+              "synergy": 0.03,
+              "inclusion": 10918,
+              "num_decks": 10918,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "c21565d0-fc40-4d89-9b27-87c03385e0af",
+              "name": "City of Brass",
+              "sanitized": "city-of-brass",
+              "url": "/cards/city-of-brass",
+              "synergy": 0.03,
+              "inclusion": 10730,
+              "num_decks": 10730,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "02138fbb-3962-4348-8d31-faaefba0b8b2",
+              "name": "Raugrin Triome",
+              "sanitized": "raugrin-triome",
+              "url": "/cards/raugrin-triome",
+              "synergy": 0.06,
+              "inclusion": 10561,
+              "num_decks": 10561,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "48810b27-0646-4ff9-9d4d-c6d09b2e0267",
+              "name": "Frontier Bivouac",
+              "sanitized": "frontier-bivouac",
+              "url": "/cards/frontier-bivouac",
+              "synergy": 0.05,
+              "inclusion": 10470,
+              "num_decks": 10470,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "504a69eb-3c2d-4bb1-b117-252b15acf0c2",
+              "name": "Mana Confluence",
+              "sanitized": "mana-confluence",
+              "url": "/cards/mana-confluence",
+              "synergy": 0.04,
+              "inclusion": 10426,
+              "num_decks": 10426,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "91658f56-12c9-4173-94ad-dfd186b1dbae",
+              "name": "Temple of the Dragon Queen",
+              "sanitized": "temple-of-the-dragon-queen",
+              "url": "/cards/temple-of-the-dragon-queen",
+              "synergy": 0.19,
+              "inclusion": 10325,
+              "num_decks": 10325,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "0b1a84b6-4202-4413-80ed-4142c51e619a",
+              "name": "Jungle Shrine",
+              "sanitized": "jungle-shrine",
+              "url": "/cards/jungle-shrine",
+              "synergy": 0.01,
+              "inclusion": 8345,
+              "num_decks": 8345,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "9fd41ad5-6b36-482e-8305-bbc709668470",
+              "name": "Mystic Monastery",
+              "sanitized": "mystic-monastery",
+              "url": "/cards/mystic-monastery",
+              "synergy": 0.04,
+              "inclusion": 8112,
+              "num_decks": 8112,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "f0001153-dbcb-44e5-99be-2c186c9b10b0",
+              "name": "Opulent Palace",
+              "sanitized": "opulent-palace",
+              "url": "/cards/opulent-palace",
+              "synergy": 0.01,
+              "inclusion": 7935,
+              "num_decks": 7935,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            },
+            {
+              "id": "a30f5555-2fbe-4c88-9e4f-1f2e81ea6cfd",
+              "name": "Evolving Wilds",
+              "sanitized": "evolving-wilds",
+              "url": "/cards/evolving-wilds",
+              "synergy": -0.03,
+              "inclusion": 7923,
+              "num_decks": 7923,
+              "potential_decks": 45856,
+              "trend_zscore": 0.0
+            }
+          ],
+          "header": "Lands",
+          "tag": "lands"
+        }
+      ],
+      "card": {
+        "inclusion": 45856,
+        "num_decks": 45856,
+        "rank": 1,
+        "color_identity": [
+          "W",
+          "U",
+          "B",
+          "R",
+          "G"
+        ],
+        "cmc": 9.0,
+        "id": "10d42b35-844f-4a64-9981-c6118d45e826",
+        "image_uris": [
+          {
+            "normal": "https://cards.scryfall.io/normal/front/1/0/10d42b35-844f-4a64-9981-c6118d45e826.jpg?1689999317",
+            "art_crop": "https://cards.scryfall.io/art_crop/front/1/0/10d42b35-844f-4a64-9981-c6118d45e826.jpg?1689999317"
+          }
+        ],
+        "layout": "normal",
+        "name": "The Ur-Dragon",
+        "names": [
+          "The Ur-Dragon"
+        ],
+        "prices": {
+          "cardhoarder": {
+            "price": 0.03,
+            "url": "https://www.cardhoarder.com/cards/65675?affiliate_id=edhrec",
+            "slug": "65675"
+          },
+          "cardkingdom": {
+            "price": 34.99,
+            "url": "https://www.cardkingdom.com/mtg/promotional/the-ur-dragon-magiccon-foil?partner=edhrec&utm_source=edhrec&utm_medium=affiliate&utm_campaign=edhrec",
+            "slug": "mtg/promotional/the-ur-dragon-magiccon-foil"
+          },
+          "cardmarket": {
+            "price": 32.6,
+            "set": "Commander Masters: Extras",
+            "url": "https://www.cardmarket.com/en/Magic/Products/Search?searchString=The+Ur-Dragon"
+          },
+          "face2face": {
+            "price": 32.89,
+            "url": "https://www.facetofacegames.com/search?q=The Ur-Dragon",
+            "slug": "The Ur-Dragon"
+          },
+          "manapool": {
+            "price": 30.7,
+            "slug": "cmm/361/the-ur-dragon"
+          },
+          "mtgstocks": {
+            "price": 32.94,
+            "slug": "89770-the-ur-dragon",
+            "url": "https://www.mtgstocks.com/prints/89770-the-ur-dragon"
+          },
+          "scg": {
+            "price": 30.39,
+            "slug": "the-ur-dragon-sgl-mtg-c17-48-enf"
+          },
+          "tcgplayer": {
+            "price": 35.2,
+            "url": "https://www.tcgplayer.com/product/139800/magic-commander-2017-the-ur-dragon",
+            "slug": "139800/magic-commander-2017-the-ur-dragon",
+            "subType": "Foil",
+            "priceSource": "midPrice",
+            "_tier": 1
+          },
+          "tcgl": {
+            "price": 1086,
+            "slug": "cmm_361_en",
+            "price_usd": 53.32
+          }
+        },
+        "primary_type": "Creature",
+        "rarity": "mythic",
+        "salt": 1.9667221297836939,
+        "sanitized": "the-ur-dragon",
+        "scryfall_uri": "https://scryfall.com/card/cmm/361/the-ur-dragon?utm_source=api",
+        "type": "Legendary Creature \u2014 Dragon Avatar",
+        "is_commander": true,
+        "label": "45856 decks (0.537%)\nRank #1",
+        "legal_commander": true,
+        "precon": "Draconic Domination",
+        "url": null
+      }
+    },
+    "keywords": "The,Ur-Dragon,Commander",
+    "title": "The Ur-Dragon (Commander)"
+  }
+}

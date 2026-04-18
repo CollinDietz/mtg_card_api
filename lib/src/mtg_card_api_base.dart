@@ -3,6 +3,7 @@ import 'package:scryfall_api/scryfall_api.dart';
 
 import 'edhrec/edhrec_api_client.dart';
 import 'edhrec/models/edhrec_card_data.dart';
+import 'models/mtg_card_result.dart';
 import 'rate_limiter.dart';
 
 /// Unified MTG card API client that wraps Scryfall with rate limiting
@@ -17,15 +18,13 @@ class MtgCardApi {
   /// All requests go through a shared [RateLimiter] to respect API
   /// rate limits. You can provide your own [httpClient] and
   /// [rateLimiter] for testing or custom configuration.
-  MtgCardApi({
-    http.Client? httpClient,
-    RateLimiter? rateLimiter,
-  })  : _rateLimiter = rateLimiter ?? RateLimiter(),
-        _scryfallClient = ScryfallApiClient(httpClient: httpClient),
-        _edhrecClient = EdhrecApiClient(
-          httpClient: httpClient,
-          rateLimiter: rateLimiter ?? RateLimiter(),
-        );
+  MtgCardApi({http.Client? httpClient, RateLimiter? rateLimiter})
+    : _rateLimiter = rateLimiter ?? RateLimiter(),
+      _scryfallClient = ScryfallApiClient(httpClient: httpClient),
+      _edhrecClient = EdhrecApiClient(
+        httpClient: httpClient,
+        rateLimiter: rateLimiter ?? RateLimiter(),
+      );
 
   // ---------------------------------------------------------------------------
   // Scryfall: Cards
@@ -57,52 +56,52 @@ class MtgCardApi {
   }
 
   /// Gets a card by its Scryfall [id].
-  Future<MtgCard> getCardById(String id) {
-    return _rateLimiter.throttle(() => _scryfallClient.getCardById(id));
+  Future<MtgCardResult> getCardById(String id) async {
+    final card = await _rateLimiter.throttle(
+      () => _scryfallClient.getCardById(id),
+    );
+    return MtgCardResult(card: card);
   }
 
   /// Gets a card by [name]. Defaults to [SearchType.exact].
-  Future<MtgCard> getCardByName(
+  Future<MtgCardResult> getCardByName(
     String name, {
     SearchType searchType = SearchType.exact,
     String? set,
-  }) {
-    return _rateLimiter.throttle(
-      () => _scryfallClient.getCardByName(
-        name,
-        searchType: searchType,
-        set: set,
-      ),
+  }) async {
+    final card = await _rateLimiter.throttle(
+      () =>
+          _scryfallClient.getCardByName(name, searchType: searchType, set: set),
     );
+    return MtgCardResult(card: card);
   }
 
   /// Gets a card by set code and collector number.
-  Future<MtgCard> getCardBySetCodeAndCollectorNumber(
+  Future<MtgCardResult> getCardBySetCodeAndCollectorNumber(
     String setCode,
     String collectorNumber, {
     Language? language,
-  }) {
-    return _rateLimiter.throttle(
+  }) async {
+    final card = await _rateLimiter.throttle(
       () => _scryfallClient.getCardBySetCodeAndCollectorNumber(
         setCode,
         collectorNumber,
         language: language,
       ),
     );
+    return MtgCardResult(card: card);
   }
 
   /// Gets a random card, optionally filtered by [query].
-  Future<MtgCard> getRandomCard({String? query}) {
-    return _rateLimiter.throttle(
+  Future<MtgCardResult> getRandomCard({String? query}) async {
+    final card = await _rateLimiter.throttle(
       () => _scryfallClient.getRandomCard(query: query),
     );
+    return MtgCardResult(card: card);
   }
 
   /// Autocompletes a partial card name.
-  Future<Catalog> autocompleteCardName(
-    String query, {
-    bool? includeExtras,
-  }) {
+  Future<Catalog> autocompleteCardName(String query, {bool? includeExtras}) {
     return _rateLimiter.throttle(
       () => _scryfallClient.autocompleteCardName(
         query,
@@ -112,9 +111,7 @@ class MtgCardApi {
   }
 
   /// Gets multiple cards by identifiers in a single request.
-  Future<CardList> getCardsByIdentifiers(
-    List<CardIdentifier> identifiers,
-  ) {
+  Future<CardList> getCardsByIdentifiers(List<CardIdentifier> identifiers) {
     return _rateLimiter.throttle(
       () => _scryfallClient.getCardsByIdentifiers(identifiers),
     );
@@ -160,6 +157,29 @@ class MtgCardApi {
   // ---------------------------------------------------------------------------
   // EDHREC
   // ---------------------------------------------------------------------------
+
+  /// Decorates a [MtgCardResult] with EDHREC data.
+  ///
+  /// Returns a new [MtgCardResult] with commander usage stats,
+  /// similar cards, combos, and more attached.
+  Future<MtgCardResult> decorateWithEdhrec(MtgCardResult result) async {
+    final edhrecData = await _edhrecClient.getCardData(result.card.name);
+    return result.withEdhrecData(edhrecData);
+  }
+
+  /// Decorates a [MtgCardResult] with EDHREC commander data.
+  ///
+  /// Throws [StateError] if the card is not a valid commander.
+  /// Use [MtgCardResult.isValidCommander] to check first.
+  Future<MtgCardResult> decorateWithCommanderEdhrec(
+    MtgCardResult result,
+  ) async {
+    if (!result.isValidCommander) {
+      throw StateError('"${result.card.name}" is not a valid commander');
+    }
+    final data = await _edhrecClient.getCommanderData(result.card.name);
+    return result.withCommanderData(data);
+  }
 
   /// Gets EDHREC data for a card by its display name.
   ///

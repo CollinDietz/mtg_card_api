@@ -4,6 +4,7 @@ import 'package:http/http.dart' as http;
 
 import '../rate_limiter.dart';
 import 'models/edhrec_card_data.dart';
+import 'models/edhrec_commander_data.dart';
 
 /// Client for fetching card data from EDHREC's JSON API.
 class EdhrecApiClient {
@@ -39,6 +40,27 @@ class EdhrecApiClient {
 
     final json = jsonDecode(response.body) as Map<String, dynamic>;
     return EdhrecCardData.fromJson(json);
+  }
+
+  /// Fetches EDHREC commander data by its sanitized name.
+  ///
+  /// The [cardName] should be the URL-safe slug (e.g. "the-ur-dragon").
+  /// Use [sanitizeCardName] to convert a display name.
+  Future<EdhrecCommanderData> getCommanderData(String cardName) async {
+    final sanitized = sanitizeCardName(cardName);
+    final uri = Uri.parse('$_baseUrl/pages/commanders/$sanitized.json');
+
+    final response = await _rateLimiter.throttle(() => _httpClient.get(uri));
+
+    if (response.statusCode != 200) {
+      throw EdhrecException(
+        'Failed to fetch EDHREC commander data for "$cardName"',
+        statusCode: response.statusCode,
+      );
+    }
+
+    final json = jsonDecode(response.body) as Map<String, dynamic>;
+    return EdhrecCommanderData.fromJson(json);
   }
 
   /// Converts a card display name to the URL-safe slug EDHREC expects.
