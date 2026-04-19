@@ -3,7 +3,9 @@ import 'package:scryfall_api/scryfall_api.dart';
 
 import 'edhrec/edhrec_api_client.dart';
 import 'edhrec/models/edhrec_card_data.dart';
+import 'edhrec/models/edhrec_top_commanders_filter.dart';
 import 'models/mtg_card_result.dart';
+import 'pagination.dart';
 import 'rate_limiter.dart';
 
 /// Unified MTG card API client that wraps Scryfall with rate limiting
@@ -31,7 +33,7 @@ class MtgCardApi {
   // ---------------------------------------------------------------------------
 
   /// Searches for cards matching [query] using Scryfall search syntax.
-  Future<PaginableList<MtgCard>> searchCards(
+  Future<PaginableList<MtgCardResult>> searchCards(
     String query, {
     RollupMode? rollupMode,
     SortingOrder? sortingOrder,
@@ -40,9 +42,51 @@ class MtgCardApi {
     bool? includeMultilingual,
     bool? includeVariations,
     int? page,
-  }) {
-    return _rateLimiter.throttle(
+  }) async {
+    final results = await _rateLimiter.throttle(
       () => _scryfallClient.searchCards(
+        query,
+        rollupMode: rollupMode,
+        sortingOrder: sortingOrder,
+        sortingDirection: sortingDirection,
+        includeExtras: includeExtras,
+        includeMultilingual: includeMultilingual,
+        includeVariations: includeVariations,
+        page: page,
+      ),
+    );
+    return PaginableList(
+      data: results.data.map((card) => MtgCardResult(card: card)).toList(),
+      hasMore: results.hasMore,
+      nextPage: results.nextPage,
+      totalCards: results.totalCards,
+      warnings: results.warnings,
+    );
+  }
+
+  /// Streams cards matching [query] with automatic pagination.
+  ///
+  /// Automatically fetches pages on-demand and prefetches the next page
+  /// before the current page is exhausted. Each card is wrapped in a
+  /// [MtgCardResult] so it can be decorated with EDHREC data.
+  ///
+  /// Example:
+  /// ```dart
+  /// await for (final result in api.searchCardsStream('type:creature')) {
+  ///   print(result.card.name);
+  /// }
+  /// ```
+  Stream<MtgCardResult> searchCardsStream(
+    String query, {
+    RollupMode? rollupMode,
+    SortingOrder? sortingOrder,
+    SortingDirection? sortingDirection,
+    bool? includeExtras,
+    bool? includeMultilingual,
+    bool? includeVariations,
+  }) {
+    return createPaginationStream(
+      (page) => searchCards(
         query,
         rollupMode: rollupMode,
         sortingOrder: sortingOrder,
@@ -163,7 +207,13 @@ class MtgCardApi {
   /// Returns a new [MtgCardResult] with commander usage stats,
   /// similar cards, combos, and more attached.
   Future<MtgCardResult> decorateWithEdhrec(MtgCardResult result) async {
-    final edhrecData = await _edhrecClient.getCardData(result.card.name);
+    final cardName = result.card?.name ?? result.edhrecEntry?.name;
+    if (cardName == null) {
+      throw StateError(
+        'Cannot decorate: result has neither card nor edhrecEntry',
+      );
+    }
+    final edhrecData = await _edhrecClient.getCardData(cardName);
     return result.withEdhrecData(edhrecData);
   }
 
@@ -175,9 +225,10 @@ class MtgCardApi {
     MtgCardResult result,
   ) async {
     if (!result.isValidCommander) {
-      throw StateError('"${result.card.name}" is not a valid commander');
+      final cardName = result.card?.name ?? 'Unknown';
+      throw StateError('"$cardName" is not a valid commander');
     }
-    final data = await _edhrecClient.getCommanderData(result.card.name);
+    final data = await _edhrecClient.getCommanderData(result.card!.name);
     return result.withCommanderData(data);
   }
 
@@ -186,6 +237,39 @@ class MtgCardApi {
   /// Returns commander usage stats, similar cards, combos, and more.
   Future<EdhrecCardData> getEdhrecData(String cardName) {
     return _edhrecClient.getCardData(cardName);
+  }
+
+  /// Streams top commanders from EDHREC, following all pages automatically.
+  ///
+  /// The [filter] determines which commanders are returned.
+  ///
+  /// Returns [MtgCardResult] with EDHREC entry data (no Scryfall card fetched).
+  /// The [MtgCardResult.edhrecEntry] field contains commander stats.
+  /// Call [getCardByName] to fetch full card details if needed.
+  ///
+  /// Example:
+  /// ```dart
+  /// await for (final result in api.streamTopCommanders(EdhrecTopCommandersFilter.year)) {
+  ///   final entry = result.edhrecEntry!;
+  ///   print('${entry.name}: ${entry.numDecks} decks');
+  /// }
+  /// ```
+  Stream<MtgCardResult> streamTopCommanders(
+    EdhrecTopCommandersFilter filter,
+  ) async* {
+    final first = await _edhrecClient.getTopCommanders(filter);
+    for (final commander in first.commanders) {
+      yield MtgCardResult(edhrecEntry: commander);
+    }
+
+    String? more = first.more;
+    while (more != null) {
+      final page = await _edhrecClient.getMoreCommanders(more);
+      for (final commander in page.commanders) {
+        yield MtgCardResult(edhrecEntry: commander);
+      }
+      more = page.more;
+    }
   }
 
   // ---------------------------------------------------------------------------

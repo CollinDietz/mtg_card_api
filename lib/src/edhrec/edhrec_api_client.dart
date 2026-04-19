@@ -5,6 +5,8 @@ import 'package:http/http.dart' as http;
 import '../rate_limiter.dart';
 import 'models/edhrec_card_data.dart';
 import 'models/edhrec_commander_data.dart';
+import 'models/edhrec_top_commanders_filter.dart';
+import 'models/edhrec_top_commanders_list.dart';
 
 /// Client for fetching card data from EDHREC's JSON API.
 class EdhrecApiClient {
@@ -61,6 +63,48 @@ class EdhrecApiClient {
 
     final json = jsonDecode(response.body) as Map<String, dynamic>;
     return EdhrecCommanderData.fromJson(json);
+  }
+
+  /// Fetches top commanders by timeframe or color filter.
+  ///
+  /// Returns list of top commanders sorted by popularity.
+  Future<EdhrecTopCommandersList> getTopCommanders(
+    EdhrecTopCommandersFilter filter,
+  ) async {
+    final uri = Uri.parse('$_baseUrl/pages/commanders/${filter.value}.json');
+
+    final response = await _rateLimiter.throttle(() => _httpClient.get(uri));
+
+    if (response.statusCode != 200) {
+      throw EdhrecException(
+        'Failed to fetch top commanders for filter "${filter.value}"',
+        statusCode: response.statusCode,
+      );
+    }
+
+    final json = jsonDecode(response.body) as Map<String, dynamic>;
+    return EdhrecTopCommandersList.fromJson(json, filter.value);
+  }
+
+  /// Fetches the next page of top commanders using the [morePath] from a
+  /// prior [EdhrecTopCommandersList] or [EdhrecCommandersPage].
+  ///
+  /// [morePath] is the `more` field value, e.g.
+  /// `"commanders/year-past2years-1.json"`.
+  Future<EdhrecCommandersPage> getMoreCommanders(String morePath) async {
+    final uri = Uri.parse('$_baseUrl/pages/$morePath');
+
+    final response = await _rateLimiter.throttle(() => _httpClient.get(uri));
+
+    if (response.statusCode != 200) {
+      throw EdhrecException(
+        'Failed to fetch top commanders page "$morePath"',
+        statusCode: response.statusCode,
+      );
+    }
+
+    final json = jsonDecode(response.body) as Map<String, dynamic>;
+    return EdhrecCommandersPage.fromJson(json);
   }
 
   /// Converts a card display name to the URL-safe slug EDHREC expects.

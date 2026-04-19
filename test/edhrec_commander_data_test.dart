@@ -1,7 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:mtg_card_api/src/edhrec/models/edhrec_card_data.dart';
 import 'package:mtg_card_api/src/edhrec/models/edhrec_commander_data.dart';
 import 'package:test/test.dart';
 
